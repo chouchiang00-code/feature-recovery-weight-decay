@@ -1,0 +1,99 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 2026121710,
+  "scipy": "1.18.1",
+  "eta": 0.01,
+  "tail": 5000,
+  "histories": 512,
+  "margin": 0.15,
+  "arms": [
+    "baseline",
+    "early",
+    "late",
+    "uniform",
+    "stop_zero",
+    "stop_margin"
+  ],
+  "cases": [
+    {
+      "tag": "d2",
+      "factors": [
+        0.08,
+        0.08
+      ],
+      "lam": 0.01,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "tag": "d2_unequal",
+      "factors": [
+        0.092,
+        0.06956521739130435
+      ],
+      "lam": 0.01,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "tag": "d3",
+      "factors": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "lam": 0.0085,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "tag": "d4",
+      "factors": [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "lam": 0.0075,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "tag": "d3_small",
+      "factors": [
+        0.04,
+        0.04,
+        0.04
+      ],
+      "lam": 0.0085,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    }
+  ],
+  "margin_rule": "stop at first min(Q(+), -Q(-)) > margin or at pulse cap",
+  "hold": "both signs strict at common window end and every following update",
+  "check_every": 1,
+  "duration": "ceil(1.25*t_star/eta); d3_small uses d3 duration",
+  "initialization": "deterministic positive factors; no H0 pre-phase"
+}

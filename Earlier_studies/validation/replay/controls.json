@@ -1,0 +1,49 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "tables": {
+    "table9_budget_calibration.csv": {
+      "script": "run_budget_calibration.py",
+      "match": "exact (LF-normalized)",
+      "rows": 81,
+      "sha256_LF": "0b7d150e6797929b627bfb33daa0e3bf4a731925f246c3d3dbfe7973ec068612"
+    },
+    "table9_budget_summary.csv": {
+      "script": "run_budget_calibration.py",
+      "match": "exact (LF-normalized)",
+      "rows": 9,
+      "sha256_LF": "d99fc77583d9aff87f2e16de3b19b9ef407177f4ebeda9ee856108fe3da8a457"
+    },
+    "exp9_first_passage.csv": {
+      "script": "run_budget_calibration.py",
+      "match": "exact (LF-normalized)",
+      "rows": 9216,
+      "sha256_LF": "8d2dfd14ae22d23d701401ef4c016b64f4afdd053b994ab5db7cc1b78f4c7d6e"
+    },
+    "table9_budget_followup.csv": {
+      "script": "run_budget_followup.py",
+      "match": "exact (LF-normalized)",
+      "rows": 27,
+      "sha256_LF": "e50a2c5d37cff903c027688305282230b64c9aac56f8c3f9a6d982371eb56457"
+    },
+    "paired_gate_control.csv": {
+      "script": "run_paired_gate_control.py",
+      "match": "exact (LF-normalized)",
+      "rows": 300,
+      "sha256_LF": "b9749fc468c3ee7d3475e65a4e2618040a1344b9a5d8fe10071d31c470cbbfac"
+    },
+    "equal_budget_control.csv": {
+      "script": "run_equal_budget_control.py",
+      "match": "exact (LF-normalized)",
+      "rows": 16,
+      "sha256_LF": "b1e394521f1b8aa7f6436203a5fe0df496357b25ea94ee4dd622a796e77e7327"
+    },
+    "equal_budget_control_runs.csv": {
+      "script": "run_equal_budget_control.py",
+      "match": "exact (LF-normalized)",
+      "rows": 3200,
+      "sha256_LF": "ec60b9360399e8e48527fb3930833b43492efd0b4347365a31d0198e90dd0356"
+    }
+  }
+}

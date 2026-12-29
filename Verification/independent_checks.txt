@@ -1,0 +1,10 @@
+Full factor ODE / finite differences, max absolute differences: [3.04432035e-10 9.45779277e-09 4.74348791e-08 8.81803430e-08
+ 9.88083428e-08 1.48183021e-10]
+30 deterministic thresholds cross-checked forward.
+Pilot data replay and least-squares fits passed. Matched costs verified on all histories.
+All binomial intervals cross-checked against SciPy.
+Dense arms share the change state. All 783,360 checkpoint evaluations re-aggregated.
+Independent direct SGD replay passed for 24 trajectories. Endpoint logic checked for all arms.
+Geometric-gap optimization checked against explicit safe steps at all 15 depth/step settings.
+Equal-allowance check passed. All 22,528 pair budgets and all 12,288 fresh outcomes verified.
+PASS

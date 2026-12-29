@@ -1,0 +1,6 @@
+# Numerical records and their original line endings are covered by SHA-256.
+* -text
+*.gz binary
+*.png binary
+*.npz binary
+*.pdf binary

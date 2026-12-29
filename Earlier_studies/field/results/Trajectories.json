@@ -1,0 +1,44 @@
+{
+  "article": "FigS5",
+  "figure": "Why endpoint, duration and reward rank policies differently on digits",
+  "description": "The first two rows track class separation, qualifying histories, false positives and reward on real inputs with simulated rewards. The bottom panels show the fraction of histories meeting each duration requirement. Uniform exploration leads no decay at 50 percent, but trails it at 99 percent.",
+  "source": "field/results/Trajectories.pdf",
+  "width_mm": 130.743,
+  "height_mm": 135.467,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 73,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "digits_runs": "8e9d7b03213024d300a9050108e678277012b131f536bd76c630168c2302febb",
+    "digits_curve": "9bfbd034bd00ba84d75f9046a9e2b59d3a884270e0f293751c9f4eb1aeae67bf"
+  },
+  "value_files": {
+    "figures/data/FigS5_profile.csv": {
+      "rows": 2134,
+      "sha256": "71fd42c50dc0aea5b75c44cce866929e467639e9f31b793cb04754da9eb81d5d"
+    },
+    "figures/data/FigS5_summary.csv": {
+      "rows": 12,
+      "sha256": "b2c66aa6a39ebb22372686166afb8d878ec5fe1714a58e45c5824867817e4cb1"
+    },
+    "figures/data/FigS5_learning.csv": {
+      "rows": 1104,
+      "sha256": "4b1924cbf856214b1a00540a183136bfd86c9d1a5ef5c6f98c5efe26dded136d"
+    }
+  },
+  "source_files_sha256": {
+    "field/digits/0_both.npz": "45798c75960a428a644fafe12bc51e2897cada22e3a3bbd2a29e3195558a4666",
+    "field/digits/0_early.npz": "571bf9876c2b2c393807947dc258dcd03434acb953652c5fde0e3e772852f3bb",
+    "field/digits/0_off.npz": "f682d29c6200fe1973fb6dfa3bcc3c7c2a347a9d318728a4d27a4edb1ddc149c",
+    "field/digits/0_uniform.npz": "e6792f06a304f60cde26f7fa262accf1c9812ea2c220a90e73d9e80754a2caa9",
+    "field/digits/1_both.npz": "505cd519b277860bf7f3f6803a93a2fe1d19483c02242c82a58662e3509dd411",
+    "field/digits/1_early.npz": "e3dcdc9d687bb0bf18d7fa9cfbe06398cffccf7afbedd4676d1c1f9041ecc15d",
+    "field/digits/1_off.npz": "e4e702186a9bbd37db5d065bd646856b6fa4e9b8a39fd68d30693511d1f45e7a",
+    "field/digits/1_uniform.npz": "ab97415d38b69d4c67f4c1ca7521cd0509ac103cc6b4a8c310ac57b1de210a35",
+    "field/results/digits_curve.csv": "9bfbd034bd00ba84d75f9046a9e2b59d3a884270e0f293751c9f4eb1aeae67bf",
+    "field/results/digits_runs.csv": "8e9d7b03213024d300a9050108e678277012b131f536bd76c630168c2302febb"
+  }
+}

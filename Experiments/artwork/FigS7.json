@@ -1,0 +1,16 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "pandas": "3.0.1",
+  "name": "FigS7",
+  "summary": "Distributions of exploration cost and paired differences in crossing time",
+  "width_pt": 448.0,
+  "height_pt": 317,
+  "font": "Arial",
+  "source_files": {
+    "raw/E1_unknown.csv.gz": "1be0b9795cd18e87e22e1bf1531640d8e50006108eeb30e699fd0193270c5ca5",
+    "raw/E4_clock.csv.gz": "41fabf20402ccf4b48e2a8ea7f49a65f16426285de9691df2d73999c83a0cd80"
+  },
+  "matplotlib": "3.11.2"
+}

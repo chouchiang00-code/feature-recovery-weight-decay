@@ -1,0 +1,112 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 2026121714,
+  "n": 768,
+  "scipy": "1.18.1",
+  "target_p": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "settings": [
+    {
+      "eta": 0.01,
+      "tag": "d2",
+      "factors": [
+        0.08,
+        0.08
+      ],
+      "lam": 0.01,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "eta": 0.001,
+      "tag": "d2",
+      "factors": [
+        0.08,
+        0.08
+      ],
+      "lam": 0.01,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "eta": 0.0001,
+      "tag": "d2",
+      "factors": [
+        0.08,
+        0.08
+      ],
+      "lam": 0.01,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "eta": 0.001,
+      "tag": "d2_unequal",
+      "factors": [
+        0.092,
+        0.06956521739130435
+      ],
+      "lam": 0.01,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "eta": 0.001,
+      "tag": "d3",
+      "factors": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "lam": 0.0085,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    },
+    {
+      "eta": 0.001,
+      "tag": "d4",
+      "factors": [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "lam": 0.0075,
+      "b0": -0.25,
+      "m": -0.65,
+      "g": 1.5,
+      "base": 0.00625,
+      "cap": 0.1,
+      "sigma": 0.5
+    }
+  ],
+  "duration": "floor((t_star+sqrt(eta)*sd_time*ndtri(p))/eta)",
+  "window": "ceil(1.5*t_star/eta)",
+  "tail": "ceil(5/eta)",
+  "hold": "strictly correct at the window end and every following update",
+  "paired": "same random stream for levels and schedules within a setting"
+}

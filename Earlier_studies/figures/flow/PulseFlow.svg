@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="130.74305mm" height="105.12778mm" viewBox="0 0 370.610212 298.0" role="img" aria-labelledby="title desc">
+<title id="title">Calibrating an exploration pulse</title><desc id="desc">Three target probabilities correspond to 1,578, 1,803 and 2,027 updates at the cap. The last setting retains both correct decisions in 684 of 768 paired histories.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g id="panel_a" inkscape:groupmode="layer" inkscape:label="A  Conditions">
+<text id="a_text_000" x="0.8000" y="10.35000" text-anchor="start" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="11.0" font-weight="700">a</text>
+<text id="a_text_001" x="14.1000" y="9.80750" text-anchor="start" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="9.45" font-weight="700">When can we calibrate a pulse?</text>
+<text id="a_text_002" x="369.6102" y="9.37000" text-anchor="end" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="400">Known model · (12) holds · σ &gt; 0</text>
+<rect id="a_rect_003" stroke="#14649A" stroke-width="0.69" fill="#E8F2FA" x="1.25" y="20.0" width="69.75" height="33.0" />
+<polygon id="a_poly_004" stroke="#364452" stroke-width="0.77" fill="#FFFFFF" points="90.70000,20.00000 153.30000,20.00000 159.50000,26.20000 159.50000,46.80000 153.30000,53.00000 90.70000,53.00000 84.50000,46.80000 84.50000,26.20000"/>
+<polygon id="a_poly_005" stroke="#364452" stroke-width="0.77" fill="#FFFFFF" points="191.70000,20.00000 272.30000,20.00000 278.50000,26.20000 278.50000,46.80000 272.30000,53.00000 191.70000,53.00000 185.50000,46.80000 185.50000,26.20000"/>
+<rect id="a_rect_006" stroke="#14649A" stroke-width="0.69" fill="#E8F2FA" x="304.5" y="20.0" width="64.85" height="33.0" />
+<polyline id="a_line_007" stroke="#14649A" stroke-width="0.9" fill="none" points="71.30000,36.50000 80.11800,36.50000"/>
+<polygon id="a_poly_008" stroke="none" stroke-width="0.7" fill="#14649A" points="83.55000,36.50000 79.15000,38.63400 79.15000,34.36600"/>
+<polyline id="a_line_009" stroke="#14649A" stroke-width="0.9" fill="none" points="159.80000,36.50000 181.11800,36.50000"/>
+<polygon id="a_poly_010" stroke="none" stroke-width="0.7" fill="#14649A" points="184.55000,36.50000 180.15000,38.63400 180.15000,34.36600"/>
+<text id="a_text_011" x="172.1750" y="32.50000" text-anchor="middle" fill="#14649A" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="700">Yes</text>
+<polyline id="a_line_012" stroke="#14649A" stroke-width="0.9" fill="none" points="278.80000,36.50000 300.11800,36.50000"/>
+<polygon id="a_poly_013" stroke="none" stroke-width="0.7" fill="#14649A" points="303.55000,36.50000 299.15000,38.63400 299.15000,34.36600"/>
+<text id="a_text_014" x="291.1750" y="32.50000" text-anchor="middle" fill="#14649A" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="700">Yes</text>
+<text id="a_text_015" x="36.1000" y="32.35500" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="700">Maximum rate</text>
+<text id="a_text_016" x="36.1000" y="46.13750" text-anchor="middle" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.25" font-weight="400">Track X̂ and P</text>
+<text id="a_text_017" x="122.0000" y="32.36200" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.32" font-weight="700">Finite contact?</text>
+<text id="a_text_018" x="122.0000" y="46.34750" text-anchor="middle" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.85" font-weight="400">q̂(t<tspan font-size="73%" dy="1.858">∗</tspan><tspan dy="-1.858">​</tspan>) = 0</text>
+<text id="a_text_019" x="232.0000" y="32.36200" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.32" font-weight="700">All conditions met?</text>
+<text id="a_text_020" x="232.0000" y="46.10600" text-anchor="middle" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.16" font-weight="400">γ &gt; 0, t<tspan font-size="73%" dy="1.714">∗</tspan><tspan dy="-1.714">​</tspan> &lt; T and (14)</text>
+<text id="a_text_021" x="336.9200" y="32.35500" text-anchor="middle" fill="#14649A" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="700">Timing scale</text>
+<text id="a_text_022" x="336.9200" y="46.13750" text-anchor="middle" fill="#14649A" font-family="Arial, Helvetica, sans-serif" font-size="8.25" font-weight="400">s<tspan font-size="73%" dy="1.732">τ</tspan><tspan dy="-1.732">​</tspan> from (27)</text>
+<polyline id="a_line_023" stroke="#A2431E" stroke-width="0.84" fill="none" points="122.00000,53.25000 122.00000,60.00000"/>
+<polyline id="a_line_024" stroke="#A2431E" stroke-width="0.84" fill="none" points="122.00000,60.00000 90.75000,60.00000"/>
+<polyline id="a_line_025" stroke="#A2431E" stroke-width="0.84" fill="none" points="90.75000,60.00000 90.75000,64.72400"/>
+<polygon id="a_poly_026" stroke="none" stroke-width="0.7" fill="#A2431E" points="90.75000,68.00000 88.71300,63.80000 92.78700,63.80000"/>
+<text id="a_text_027" x="126.0000" y="63.40000" text-anchor="start" fill="#A2431E" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="700">No</text>
+<polyline id="a_line_028" stroke="#A2431E" stroke-width="0.84" fill="none" points="232.00000,53.25000 232.00000,60.00000"/>
+<polyline id="a_line_029" stroke="#A2431E" stroke-width="0.84" fill="none" points="232.00000,60.00000 274.10000,60.00000"/>
+<polyline id="a_line_030" stroke="#A2431E" stroke-width="0.84" fill="none" points="274.10000,60.00000 274.10000,64.72400"/>
+<polygon id="a_poly_031" stroke="none" stroke-width="0.7" fill="#A2431E" points="274.10000,68.00000 272.06300,63.80000 276.13700,63.80000"/>
+<text id="a_text_032" x="228.0000" y="63.40000" text-anchor="end" fill="#A2431E" font-family="Arial, Helvetica, sans-serif" font-size="8.0" font-weight="700">No</text>
+<rect id="a_rect_033" stroke="none" stroke-width="0.7" fill="#FCF1EB" x="4.5" y="69" width="172.45" height="18" />
+<rect id="a_rect_034" stroke="none" stroke-width="0.7" fill="#FCF1EB" x="182.5" y="69" width="183.2" height="18" />
+<text id="a_text_035" x="90.7500" y="80.94200" text-anchor="middle" fill="#A2431E" font-family="Arial, Helvetica, sans-serif" font-size="8.12" font-weight="400">No deterministic schedule reaches q = 0</text>
+<text id="a_text_036" x="274.1000" y="80.94200" text-anchor="middle" fill="#A2431E" font-family="Arial, Helvetica, sans-serif" font-size="8.12" font-weight="400">Theorem 7 gives no calibration guarantee</text>
+<polyline id="a_line_037" stroke="#B7C3CB" stroke-width="0.65" fill="none" points="1.00000,95.00000 369.61021,95.00000"/>
+</g>
+<g id="panel_b" inkscape:groupmode="layer" inkscape:label="B  Pulse length">
+<text id="b_text_038" x="0.8000" y="110.15000" text-anchor="start" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="11.0" font-weight="700">b</text>
+<text id="b_text_039" x="14.1000" y="109.60750" text-anchor="start" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="9.45" font-weight="700">From a target to a pulse length</text>
+<text id="b_text_040" x="369.6102" y="109.18750" text-anchor="end" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.25" font-weight="400">p = 90% · η = 0.01 · s<tspan font-size="73%" dy="1.732">τ</tspan><tspan dy="-1.732">​</tspan> ≈ 17.5343</text>
+<rect id="b_rect_041" stroke="#A0B1BD" stroke-width="0.58" fill="#F2F5F7" x="1.2" y="117" width="125.6" height="30" />
+<rect id="b_rect_042" stroke="#A0B1BD" stroke-width="0.58" fill="#F2F5F7" x="1.2" y="153" width="125.6" height="30" />
+<text id="b_text_043" x="64.0000" y="128.38750" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.25" font-weight="700">Contact time</text>
+<text id="b_text_044" x="64.0000" y="141.23000" text-anchor="middle" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="400">t<tspan font-size="73%" dy="1.848">∗</tspan><tspan dy="-1.848">​</tspan> ≈ 18.03255</text>
+<text id="b_text_045" x="64.0000" y="164.33750" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.25" font-weight="700">Quantile correction</text>
+<text id="b_text_046" x="64.0000" y="177.05750" text-anchor="middle" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.45" font-weight="400">√η s<tspan font-size="73%" dy="1.774">τ</tspan><tspan dy="-1.774">​</tspan> Φ<tspan font-size="73%" dy="-3.211">−1</tspan><tspan dy="3.211">​</tspan>(p) ≈ 2.24711</text>
+<polyline id="b_line_047" stroke="#364452" stroke-width="0.85" fill="none" points="126.80000,132.00000 141.80000,132.00000"/>
+<polyline id="b_line_048" stroke="#364452" stroke-width="0.85" fill="none" points="141.80000,132.00000 141.80000,142.10000"/>
+<polyline id="b_line_049" stroke="#364452" stroke-width="0.85" fill="none" points="126.80000,168.00000 141.80000,168.00000"/>
+<polyline id="b_line_050" stroke="#364452" stroke-width="0.85" fill="none" points="141.80000,168.00000 141.80000,157.90000"/>
+<circle id="b_circle_051" stroke="#364452" stroke-width="0.85" fill="#FFFFFF" cx="141.8" cy="150" r="8.05" />
+<polyline id="b_line_052" stroke="#364452" stroke-width="1.15" fill="none" points="137.95000,150.00000 145.65000,150.00000"/>
+<polyline id="b_line_053" stroke="#364452" stroke-width="1.15" fill="none" points="141.80000,146.15000 141.80000,153.85000"/>
+<polyline id="b_line_054" stroke="#364452" stroke-width="0.85" fill="none" points="149.85000,150.00000 159.51300,150.00000"/>
+<polygon id="b_poly_055" stroke="none" stroke-width="0.7" fill="#364452" points="162.75000,150.00000 158.60000,152.01275 158.60000,147.98725"/>
+<rect id="b_rect_056" stroke="#8197A6" stroke-width="0.69" fill="#F2F5F7" x="163.5" y="131.5" width="81.5" height="37" />
+<text id="b_text_057" x="204.2500" y="145.65750" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.45" font-weight="700">Adjusted time</text>
+<text id="b_text_058" x="204.2500" y="160.54400" text-anchor="middle" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.84" font-weight="400">t̃<tspan font-size="73%" dy="1.856">p</tspan><tspan dy="-1.856">​</tspan> ≈ 20.27966</text>
+<polyline id="b_line_059" stroke="#14649A" stroke-width="0.95" fill="none" points="245.30000,150.00000 257.71200,150.00000"/>
+<polygon id="b_poly_060" stroke="none" stroke-width="0.7" fill="#14649A" points="261.30000,150.00000 256.70000,152.23100 256.70000,147.76900"/>
+<rect id="b_rect_061" stroke="#14649A" stroke-width="0.8" fill="#E8F2FA" x="262" y="127" width="107.35" height="46" />
+<text id="b_text_062" x="315.6500" y="139.50500" text-anchor="middle" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="700">Run at the cap</text>
+<text id="b_text_063" x="315.6500" y="153.18500" text-anchor="middle" fill="#14649A" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="400">n<tspan font-size="73%" dy="1.911">p</tspan><tspan dy="-1.911">​</tspan> = ⌊t̃<tspan font-size="73%" dy="1.911">p</tspan><tspan dy="-1.911">​</tspan> / η⌋</text>
+<text id="b_text_064" x="315.6500" y="167.75000" text-anchor="middle" fill="#14649A" font-family="Arial, Helvetica, sans-serif" font-size="10.0" font-weight="700">2,027 updates</text>
+<text id="b_text_065" x="315.6500" y="184.58500" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.1" font-weight="400">Require 0 ≤ n<tspan font-size="73%" dy="1.701">p</tspan><tspan dy="-1.701">​</tspan> ≤ N</text>
+<polyline id="b_line_066" stroke="#B7C3CB" stroke-width="0.65" fill="none" points="1.00000,192.00000 369.61021,192.00000"/>
+</g>
+<g id="panel_c" inkscape:groupmode="layer" inkscape:label="C  Timing and retention">
+<text id="c_text_067" x="0.8000" y="206.85000" text-anchor="start" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="11.0" font-weight="700">c</text>
+<text id="c_text_068" x="14.1000" y="206.30750" text-anchor="start" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="9.45" font-weight="700">Retention at three targets</text>
+<text id="c_text_069" x="369.6102" y="205.88750" text-anchor="end" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.25" font-weight="400">Two equal factors · 768 paired runs</text>
+<rect id="c_rect_070" stroke="none" stroke-width="0.7" fill="#14649A" x="1.3" y="214.5" width="14" height="6.95" />
+<text id="c_text_071" x="19.9000" y="220.80700" text-anchor="start" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.02" font-weight="400">Maximum rate</text>
+<rect id="c_rect_072" stroke="none" stroke-width="0.7" fill="#D7E1E7" x="94" y="214.5" width="14" height="6.95" />
+<text id="c_text_073" x="112.3000" y="220.80700" text-anchor="start" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.02" font-weight="400">Baseline</text>
+<rect id="c_rect_074" stroke="none" stroke-width="0.7" fill="#E1F2EF" x="163" y="214.5" width="14" height="6.95" />
+<polyline id="c_line_075" stroke="#69AD9E" stroke-width="0.58" fill="none" points="163.00000,218.50000 167.00000,214.50000"/>
+<polyline id="c_line_076" stroke="#69AD9E" stroke-width="0.58" fill="none" points="164.05000,221.45000 171.00000,214.50000"/>
+<polyline id="c_line_077" stroke="#69AD9E" stroke-width="0.58" fill="none" points="168.05000,221.45000 175.00000,214.50000"/>
+<polyline id="c_line_078" stroke="#69AD9E" stroke-width="0.58" fill="none" points="172.05000,221.45000 177.00000,216.50000"/>
+<polyline id="c_line_079" stroke="#69AD9E" stroke-width="0.58" fill="none" points="176.05000,221.45000 177.00000,220.50000"/>
+<polyline id="c_line_080" stroke="#006956" stroke-width="0.74" fill="none" points="163.00000,214.50000 163.00000,221.45000"/>
+<polyline id="c_line_081" stroke="#006956" stroke-width="0.65" fill="none" points="177.00000,214.50000 177.00000,221.45000"/>
+<text id="c_text_082" x="181.6500" y="220.80700" text-anchor="start" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.02" font-weight="400">Follow-up at baseline</text>
+<text id="c_text_083" x="1.3000" y="235.21400" text-anchor="start" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="700">Target</text>
+<text id="c_text_084" x="151.4500" y="235.21400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="700">Updates since pulse onset</text>
+<text id="c_text_085" x="300.5000" y="235.21400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="700">Retained</text>
+<text id="c_text_086" x="350.0000" y="235.21400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="700">Rate</text>
+<rect id="c_rect_087" stroke="none" stroke-width="0.7" fill="#14649A" x="37.0" y="239.63000000000002" width="112.70021840873633" height="11.34" />
+<rect id="c_rect_088" stroke="none" stroke-width="0.7" fill="#D7E1E7" x="149.70021840873633" y="239.63000000000002" width="80.48995319812789" height="11.34" />
+<rect id="c_rect_089" stroke="none" stroke-width="0.7" fill="#E1F2EF" x="230.19017160686423" y="239.63000000000002" width="35.70982839313575" height="11.34" />
+<polyline id="c_line_090" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.19017,243.63000 234.19017,239.63000"/>
+<polyline id="c_line_091" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.19017,247.63000 238.19017,239.63000"/>
+<polyline id="c_line_092" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.85017,250.97000 242.19017,239.63000"/>
+<polyline id="c_line_093" stroke="#69AD9E" stroke-width="0.58" fill="none" points="234.85017,250.97000 246.19017,239.63000"/>
+<polyline id="c_line_094" stroke="#69AD9E" stroke-width="0.58" fill="none" points="238.85017,250.97000 250.19017,239.63000"/>
+<polyline id="c_line_095" stroke="#69AD9E" stroke-width="0.58" fill="none" points="242.85017,250.97000 254.19017,239.63000"/>
+<polyline id="c_line_096" stroke="#69AD9E" stroke-width="0.58" fill="none" points="246.85017,250.97000 258.19017,239.63000"/>
+<polyline id="c_line_097" stroke="#69AD9E" stroke-width="0.58" fill="none" points="250.85017,250.97000 262.19017,239.63000"/>
+<polyline id="c_line_098" stroke="#69AD9E" stroke-width="0.58" fill="none" points="254.85017,250.97000 265.90000,239.92017"/>
+<polyline id="c_line_099" stroke="#69AD9E" stroke-width="0.58" fill="none" points="258.85017,250.97000 265.90000,243.92017"/>
+<polyline id="c_line_100" stroke="#69AD9E" stroke-width="0.58" fill="none" points="262.85017,250.97000 265.90000,247.92017"/>
+<polyline id="c_line_101" stroke="#006956" stroke-width="0.74" fill="none" points="230.19017,239.63000 230.19017,250.97000"/>
+<polyline id="c_line_102" stroke="#006956" stroke-width="0.65" fill="none" points="265.90000,239.63000 265.90000,250.97000"/>
+<text id="c_text_103" x="26.5000" y="248.21200" text-anchor="end" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.32" font-weight="700">10%</text>
+<text id="c_text_104" x="93.3501" y="248.20500" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="700">1,578</text>
+<text id="c_text_105" x="318.0000" y="248.17000" text-anchor="end" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="400">72 / 768</text>
+<text id="c_text_106" x="368.0000" y="248.22250" text-anchor="end" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.35" font-weight="700">9.38%</text>
+<rect id="c_rect_107" stroke="none" stroke-width="0.7" fill="#14649A" x="37.0" y="254.03" width="128.7696411856474" height="11.34" />
+<rect id="c_rect_108" stroke="none" stroke-width="0.7" fill="#D7E1E7" x="165.7696411856474" y="254.03" width="64.42053042121682" height="11.34" />
+<rect id="c_rect_109" stroke="none" stroke-width="0.7" fill="#E1F2EF" x="230.19017160686423" y="254.03" width="35.70982839313575" height="11.34" />
+<polyline id="c_line_110" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.19017,258.03000 234.19017,254.03000"/>
+<polyline id="c_line_111" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.19017,262.03000 238.19017,254.03000"/>
+<polyline id="c_line_112" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.85017,265.37000 242.19017,254.03000"/>
+<polyline id="c_line_113" stroke="#69AD9E" stroke-width="0.58" fill="none" points="234.85017,265.37000 246.19017,254.03000"/>
+<polyline id="c_line_114" stroke="#69AD9E" stroke-width="0.58" fill="none" points="238.85017,265.37000 250.19017,254.03000"/>
+<polyline id="c_line_115" stroke="#69AD9E" stroke-width="0.58" fill="none" points="242.85017,265.37000 254.19017,254.03000"/>
+<polyline id="c_line_116" stroke="#69AD9E" stroke-width="0.58" fill="none" points="246.85017,265.37000 258.19017,254.03000"/>
+<polyline id="c_line_117" stroke="#69AD9E" stroke-width="0.58" fill="none" points="250.85017,265.37000 262.19017,254.03000"/>
+<polyline id="c_line_118" stroke="#69AD9E" stroke-width="0.58" fill="none" points="254.85017,265.37000 265.90000,254.32017"/>
+<polyline id="c_line_119" stroke="#69AD9E" stroke-width="0.58" fill="none" points="258.85017,265.37000 265.90000,258.32017"/>
+<polyline id="c_line_120" stroke="#69AD9E" stroke-width="0.58" fill="none" points="262.85017,265.37000 265.90000,262.32017"/>
+<polyline id="c_line_121" stroke="#006956" stroke-width="0.74" fill="none" points="230.19017,254.03000 230.19017,265.37000"/>
+<polyline id="c_line_122" stroke="#006956" stroke-width="0.65" fill="none" points="265.90000,254.03000 265.90000,265.37000"/>
+<text id="c_text_123" x="26.5000" y="262.61200" text-anchor="end" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.32" font-weight="700">50%</text>
+<text id="c_text_124" x="101.3848" y="262.60500" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="700">1,803</text>
+<text id="c_text_125" x="318.0000" y="262.57000" text-anchor="end" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="400">382 / 768</text>
+<text id="c_text_126" x="368.0000" y="262.62250" text-anchor="end" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.35" font-weight="700">49.74%</text>
+<rect id="c_rect_127" stroke="none" stroke-width="0.7" fill="#14649A" x="37.0" y="268.43" width="144.76764430577222" height="11.34" />
+<rect id="c_rect_128" stroke="none" stroke-width="0.7" fill="#D7E1E7" x="181.76764430577222" y="268.43" width="48.422527301092" height="11.34" />
+<rect id="c_rect_129" stroke="none" stroke-width="0.7" fill="#E1F2EF" x="230.19017160686423" y="268.43" width="35.70982839313575" height="11.34" />
+<polyline id="c_line_130" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.19017,272.43000 234.19017,268.43000"/>
+<polyline id="c_line_131" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.19017,276.43000 238.19017,268.43000"/>
+<polyline id="c_line_132" stroke="#69AD9E" stroke-width="0.58" fill="none" points="230.85017,279.77000 242.19017,268.43000"/>
+<polyline id="c_line_133" stroke="#69AD9E" stroke-width="0.58" fill="none" points="234.85017,279.77000 246.19017,268.43000"/>
+<polyline id="c_line_134" stroke="#69AD9E" stroke-width="0.58" fill="none" points="238.85017,279.77000 250.19017,268.43000"/>
+<polyline id="c_line_135" stroke="#69AD9E" stroke-width="0.58" fill="none" points="242.85017,279.77000 254.19017,268.43000"/>
+<polyline id="c_line_136" stroke="#69AD9E" stroke-width="0.58" fill="none" points="246.85017,279.77000 258.19017,268.43000"/>
+<polyline id="c_line_137" stroke="#69AD9E" stroke-width="0.58" fill="none" points="250.85017,279.77000 262.19017,268.43000"/>
+<polyline id="c_line_138" stroke="#69AD9E" stroke-width="0.58" fill="none" points="254.85017,279.77000 265.90000,268.72017"/>
+<polyline id="c_line_139" stroke="#69AD9E" stroke-width="0.58" fill="none" points="258.85017,279.77000 265.90000,272.72017"/>
+<polyline id="c_line_140" stroke="#69AD9E" stroke-width="0.58" fill="none" points="262.85017,279.77000 265.90000,276.72017"/>
+<polyline id="c_line_141" stroke="#006956" stroke-width="0.74" fill="none" points="230.19017,268.43000 230.19017,279.77000"/>
+<polyline id="c_line_142" stroke="#006956" stroke-width="0.65" fill="none" points="265.90000,268.43000 265.90000,279.77000"/>
+<text id="c_text_143" x="26.5000" y="277.01200" text-anchor="end" fill="#172635" font-family="Arial, Helvetica, sans-serif" font-size="8.32" font-weight="700">90%</text>
+<text id="c_text_144" x="109.3838" y="277.00500" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="8.3" font-weight="700">2,027</text>
+<text id="c_text_145" x="318.0000" y="276.97000" text-anchor="end" fill="#364452" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="400">684 / 768</text>
+<text id="c_text_146" x="368.0000" y="277.02250" text-anchor="end" fill="#006956" font-family="Arial, Helvetica, sans-serif" font-size="8.35" font-weight="700">89.06%</text>
+<polyline id="c_line_147" stroke="#364452" stroke-width="0.65" fill="none" points="37.00000,283.00000 265.90000,283.00000"/>
+<polyline id="c_line_148" stroke="#364452" stroke-width="0.6" fill="none" points="37.00000,283.00000 37.00000,286.00000"/>
+<text id="c_text_149" x="37.0000" y="294.81400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="400">0</text>
+<polyline id="c_line_150" stroke="#364452" stroke-width="0.6" fill="none" points="108.41966,283.00000 108.41966,286.00000"/>
+<text id="c_text_151" x="108.4197" y="294.81400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="400">1,000</text>
+<polyline id="c_line_152" stroke="#364452" stroke-width="0.6" fill="none" points="179.83931,283.00000 179.83931,286.00000"/>
+<text id="c_text_153" x="179.8393" y="294.81400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="400">2,000</text>
+<polyline id="c_line_154" stroke="#364452" stroke-width="0.6" fill="none" points="230.19017,283.00000 230.19017,286.00000"/>
+<text id="c_text_155" x="230.1902" y="294.81400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="400">2,705</text>
+<polyline id="c_line_156" stroke="#364452" stroke-width="0.6" fill="none" points="265.90000,283.00000 265.90000,286.00000"/>
+<text id="c_text_157" x="265.9000" y="294.81400" text-anchor="middle" fill="#455968" font-family="Arial, Helvetica, sans-serif" font-size="8.04" font-weight="400">3,205</text>
+</g>
+</svg>

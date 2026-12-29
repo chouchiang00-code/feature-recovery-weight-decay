@@ -1,0 +1,17 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "pandas": "3.0.1",
+  "name": "Fig6",
+  "summary": "Concentration of a fitted budget and allowance for estimation noise",
+  "width_pt": 448.0,
+  "height_pt": 387,
+  "font": "Arial",
+  "source_files": {
+    "tables/E1_all.csv": "4ad184839818aab4b181958d5da2c7369a97bab7db3eefe95a92c436137e0a3d",
+    "tables/E1_validation.csv": "de4088a2ee2427eb0542e6d5e08eaed53c28532114e71ed3093af8c204a0d618",
+    "tables/E1_predictions.csv": "0169ae76a72b315f59d589bb913fdb43a6462da54e47124b40b074afe8d7b8fd"
+  },
+  "matplotlib": "3.11.2"
+}

@@ -1,0 +1,34 @@
+{
+  "article": "Fig6",
+  "figure": "Does a pulse improve the selected rating?",
+  "description": "Across three Jester designs, a concentration-triggered pulse gains over unchanged training. Reducing weight decay at that same alarm is competitive or better. LinUCB obtains higher average ratings. Bottom panels use the fixed items from the first file.",
+  "source": "field/results/Field.pdf",
+  "width_mm": 130.743,
+  "height_mm": 128.764,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 67,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "contrasts": "e418775f8b8ccbdc75ac3024e7b16d10d1507ad13bafb8d4ffea5cf251b400a0",
+    "jester_runs": "1142c03a18d0fe55f77828458c92c0c02becdecf6b49388d9f6cd3d1780b91e5",
+    "jester_curve": "cb737e13ac40ae762ff009751fc23c58d7b952f09b9ae7a5012c752e0e47d783"
+  },
+  "value_files": {
+    "figures/data/Fig6_contrasts.csv": {
+      "rows": 30,
+      "sha256": "ed250723dd25dc874c06a1e4d4719ab426e206623583e7f4b0549c979969a4ce"
+    },
+    "figures/data/Fig6_time.csv": {
+      "rows": 385,
+      "sha256": "2bcd9084f3708f7d12690344eecf6b6bc93dc007d82fcb8191c8b176b00a9253"
+    }
+  },
+  "source_files_sha256": {
+    "field/results/contrasts.csv": "e418775f8b8ccbdc75ac3024e7b16d10d1507ad13bafb8d4ffea5cf251b400a0",
+    "field/results/jester_curve.csv": "cb737e13ac40ae762ff009751fc23c58d7b952f09b9ae7a5012c752e0e47d783",
+    "field/results/jester_runs.csv": "1142c03a18d0fe55f77828458c92c0c02becdecf6b49388d9f6cd3d1780b91e5"
+  }
+}

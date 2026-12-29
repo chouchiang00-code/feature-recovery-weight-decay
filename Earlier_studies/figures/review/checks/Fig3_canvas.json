@@ -1,0 +1,28 @@
+{
+  "article": "FigS2",
+  "figure": "First entry relative to the normal approximation",
+  "description": "All ten empirical entry distributions are compared with a standard normal. A second row uses probability coordinates to expose deviations. The smaller step sizes reduce the 90th percentile error without ordering all distribution errors.",
+  "source": "figures/final/Fig3.pdf",
+  "width_mm": 130.743,
+  "height_mm": 110.419,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 82,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "figures/derived/entry_deadlines.csv": "0d88d0edae376e6f3101721dd9b29ab2b52c863176fa314e9523c4bc236d7715",
+    "figures/derived/entry_ecdf.csv": "9ceee3d6f24cf26cf853ad954d5b383850c34bba3900af9afe07c2a064ac0944"
+  },
+  "value_files": {
+    "figures/data/FigS2_error.csv": {
+      "rows": 14892,
+      "sha256": "cdf182a8b2b8ce97fd599410cb54f72c4d8215cfd00ee7bae10bbbd12a12f4fe"
+    },
+    "figures/data/FigS2_quantiles.csv": {
+      "rows": 10,
+      "sha256": "7f3e5736b8ea6183a67ee4e116d7a4b26a43db7d2c1d686494e376f7a15a235a"
+    }
+  }
+}

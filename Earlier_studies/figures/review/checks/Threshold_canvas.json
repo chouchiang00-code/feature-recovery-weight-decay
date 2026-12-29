@@ -1,0 +1,28 @@
+{
+  "article": "Fig1",
+  "figure": "Why sampling can fail to restore a feature",
+  "description": "Correction occurs on a pull; decay acts on every update. For the balanced depth-three example the maximum rate makes a factor grow above 0.05667 and shrink just below it. At 0.12 an early pulse retains all 512 histories. At 0.04 none of three schedules retains a history.",
+  "source": "figures/final/Threshold.pdf",
+  "width_mm": 130.743,
+  "height_mm": 82.903,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 40,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "paper_v1/data/closed_loop/product_certificates.csv": "af555d0acb7d8dabb6ed42f121c4c09cc59eb33717fbab9170d1cc3a5f809ac9",
+    "paper_v1/data/closed_loop/product_summary.csv": "dca32b8bf5331e080ab4594ff62f51d729cd973f7b700fdcc42d77bb75fec65c"
+  },
+  "value_files": {
+    "figures/data/Fig1_growth.csv": {
+      "rows": 504,
+      "sha256": "f2fdcc18a49b3568d2f1ab03927d1f3c823ca2503f1f2b8fa3d0d87ec78c87a8"
+    },
+    "figures/data/Fig1_retention.csv": {
+      "rows": 6,
+      "sha256": "94a4ab295c73eb999644935b53a9b0b7f550daff105f28e03ad3f5c7f540dc74"
+    }
+  }
+}

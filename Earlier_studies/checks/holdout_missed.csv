@@ -1,0 +1,5 @@
+clock,arm,n,bad,first_only,second_only,both,first_neg_only
+common,early,316,67523,29596,35249,2678,29596
+common,late,678,26631,26631,0,0,26386
+withdrawal,early,689,27496,27496,0,0,27427
+withdrawal,late,678,26631,26631,0,0,26386

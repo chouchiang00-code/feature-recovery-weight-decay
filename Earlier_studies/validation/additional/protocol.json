@@ -1,0 +1,37 @@
+{
+  "scope": "New validation only. No pooling with author cohorts.",
+  "N": 300,
+  "eta": 0.02,
+  "g": 1.5,
+  "m": -0.5,
+  "sigma": 0.5,
+  "lam": 0.01,
+  "initialization": {
+    "seeds": 2026121712,
+    "n_steps": 30000,
+    "epsilon": 0.012,
+    "H0": false,
+    "common_random_numbers": true,
+    "check_every": 20,
+    "SGD": "Exact equilibrium for high. b=-0.5,w=0.0013 for low. Equal positive factors.",
+    "ODE": "Eq. (4). High-only perturbation db=+0.075, dw=-0.105. DOP853 checked by RK45."
+  },
+  "after_withdrawal": {
+    "post_update": true,
+    "length": 5000,
+    "epsilon": 0.008,
+    "burst": "Original replay RNG at start of phase 2. Full end state rechecked.",
+    "uniform_seeds": 2026121750,
+    "spawn_order": [
+      75,
+      150,
+      300
+    ],
+    "bootstrap_seed": 2026121751,
+    "resampling": "10000 within-arm whole-run resamples, percentile 95% interval for the average share.",
+    "independent_arms": true,
+    "D_end": "b+w>0 and b-w<=0",
+    "all_correct": "D true for all 5000 updates",
+    "archive_comparison": "Separate cohorts. Matching time since withdrawal does not match time since switch."
+  }
+}

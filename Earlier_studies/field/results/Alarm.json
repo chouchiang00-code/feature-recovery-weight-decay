@@ -1,0 +1,40 @@
+{
+  "article": "Fig5",
+  "figure": "When the change time is hidden",
+  "description": "The detector uses prediction errors on risky pulls. In the first pair, exchanging start times changes the second run's lag from +342 to -1,668 updates. Exchanging starts within pairs preserves their total cost. The own schedule starts before the change 122 times, the swapped one 1,451 times. Both have 7 misses. Their mean fractions of correct states are 95.91 and 69.92 percent.",
+  "source": "field/results/Alarm.pdf",
+  "width_mm": 130.743,
+  "height_mm": 165.806,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 123,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "unknown_runs": "a8f37a050b5eb593f87d8fd2a747c0b1260b16d3ba62eaa8ee3acbee2178a40c",
+    "unknown_contrasts": "7e1e909e96458cb00521435dac08fd6b35f3525c6fcb8b513c2beb96204f0502"
+  },
+  "value_files": {
+    "figures/data/Fig5_counts.csv": {
+      "rows": 2688,
+      "sha256": "7d6154167f4dc1bba3b5876f82e855215485244a564d3a068107c34025513118"
+    },
+    "figures/data/Fig5_lag.csv": {
+      "rows": 8178,
+      "sha256": "acf786194708ecafa2192e82d72d7eed0bc925b7b4b57fb5afcc505b6aa2b810"
+    },
+    "figures/data/Fig5_timing.csv": {
+      "rows": 2,
+      "sha256": "7d184d98645c5c1ded97278063d9642ff212fd945aba803b43f6ed6fd60f9498"
+    },
+    "figures/data/Fig5_outcomes.csv": {
+      "rows": 7,
+      "sha256": "ac1174e6a006aa97962a04a501f1b8b1f0f930119f863d818645e2115f9aac93"
+    }
+  },
+  "source_files_sha256": {
+    "field/results/unknown_contrasts.csv": "7e1e909e96458cb00521435dac08fd6b35f3525c6fcb8b513c2beb96204f0502",
+    "field/results/unknown_runs.csv": "a8f37a050b5eb593f87d8fd2a747c0b1260b16d3ba62eaa8ee3acbee2178a40c"
+  }
+}

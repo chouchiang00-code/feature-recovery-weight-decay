@@ -1,0 +1,32 @@
+{
+  "purpose": "Follow-up to the two archived streams. A local analysis plan fixed before drawing these additional streams, after seeing manuscript observations. No public preregistration.",
+  "experiment": "13 / branch",
+  "seed": 20261218113,
+  "blocks": 8,
+  "n_per_block": 128,
+  "arms": [
+    "early",
+    "late"
+  ],
+  "shared": "Each pair shares initial parameters, commit stream and exogenous paths in the unchanged run_policy_transfer.train_block function.",
+  "window": 32000,
+  "duration": 8000,
+  "follow": 5000,
+  "comparisons": [
+    "common",
+    "withdrawal"
+  ],
+  "sample": "Pool the eight equal-sized new blocks only. Keep all historical samples separate.",
+  "primary": "late minus early, all 5001 post-common-end policy states optimal",
+  "secondary": [
+    "21-point retention",
+    "5001-point retention from each withdrawal",
+    "at least 99% optimal states (at most 50 failed times)",
+    "final greedy success",
+    "fraction of optimal states",
+    "cumulative reward",
+    "error locations among runs passing 21 but failing every-state retention"
+  ],
+  "statistic": "Differences and standard errors of the 1024 within-history paired outcomes, no reweighting or stopping. Summary comparisons are descriptive.",
+  "requirement": "No retraining on failed or unfavorable seeds. Compare stage actions directly to exact expected return in each evaluation."
+}

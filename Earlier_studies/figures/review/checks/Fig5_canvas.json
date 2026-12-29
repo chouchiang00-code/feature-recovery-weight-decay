@@ -1,0 +1,38 @@
+{
+  "article": "FigS3",
+  "figure": "A finite cutoff in training duration and a different probability limit",
+  "description": "Depths three and four lose reachability at different training durations. Binned by step, all 96 signed errors compare empirical entry with the limiting probability. A separate midpoint experiment evaluates retention after withdrawal.",
+  "source": "figures/final/Fig5.pdf",
+  "width_mm": 130.743,
+  "height_mm": 138.642,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 190,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "checks/midpoint_summary.csv": "21dfc05a33d083760abfd1c5812cba4b46507bc1806770814e7cb63875b26609",
+    "figures/derived/critical_cost.csv": "7c51297d817252e519d86d6a9445b3c23adcb2f11ddeec152e047f914b02b282",
+    "figures/derived/critical_errors.csv": "f94fb576c631acfee97d986941c89af7652d3da33c8c21490b2066cda91184ef",
+    "figures/derived/critical_frequencies.csv": "82c3a1ba8d20f982bce05e867ae07dbb41fffbde3713faec2093ca6d0ebd0535"
+  },
+  "value_files": {
+    "figures/data/FigS3_cost.csv": {
+      "rows": 4517,
+      "sha256": "7e15c03bbc5baa84cdce1da0a971e8b11dfe6bf22d4b709b015c90747e8c4d38"
+    },
+    "figures/data/FigS3_entry.csv": {
+      "rows": 96,
+      "sha256": "835097426da19e29ef7d81dbc503c7da50a1b8dd8250b6691c66ee91314d02c8"
+    },
+    "figures/data/FigS3_midpoint.csv": {
+      "rows": 6,
+      "sha256": "f9ad9f813989911ef117c343e6c6d66102668a76ea5b8b31916c580b47b38acd"
+    },
+    "figures/data/FigS3_error_summary.csv": {
+      "rows": 3,
+      "sha256": "b667eedd545b91ec824020392ea46caaf063542d3b3423e787028a7cb748f4e9"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "article": "Fig4",
+  "figure": "Retention relative to target and to uniform exploration",
+  "description": "Each row shows observed retention minus the nominal level with a pointwise Wilson interval. At 90 percent, 15 of the 16 intervals cover the target. Paired gains over equal-cost uniform exploration are largest for the depth-three and depth-four products.",
+  "source": "figures/final/Fig4.pdf",
+  "width_mm": 130.743,
+  "height_mm": 122.414,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 97,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "checks/calibration.csv": "4b7ca04305114c9506ed99c6d191568d4c8ca1a4faccab5ba83552a1cd1010a1",
+    "figures/derived/policy_retention.csv": "9a212e66e207b8e92a2ce2bda7f93f5df06f7dd73caadd27d84e2711d3e45036"
+  },
+  "value_files": {
+    "figures/data/Fig4_calibration.csv": {
+      "rows": 36,
+      "sha256": "2f3d2243e094317f06026c41746d3cd55520717bfbb755ec001124b1bfea332e"
+    },
+    "figures/data/Fig4_paired.csv": {
+      "rows": 16,
+      "sha256": "2b2d81e88e6f029eeb112e07439c53b3324a25b97764c70c48babb5a48273b4b"
+    }
+  }
+}

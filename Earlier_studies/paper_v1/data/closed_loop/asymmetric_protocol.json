@@ -1,0 +1,41 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 2026121718,
+  "width": 16,
+  "n": 512,
+  "p": 0.9,
+  "params": {
+    "tag": "d2",
+    "factors": [
+      0.08,
+      0.08
+    ],
+    "lam": 0.01,
+    "b0": -0.25,
+    "m": -0.65,
+    "g": 1.5,
+    "base": 0.00625,
+    "cap": 0.1,
+    "sigma": 0.5
+  },
+  "profiles": [
+    0.05,
+    1.0,
+    4.0
+  ],
+  "steps": [
+    0.01,
+    0.001
+  ],
+  "arms": [
+    "full",
+    "equal_proxy",
+    "uniform"
+  ],
+  "initial": "0.08 * unit(exp(rho*d))",
+  "control": "same slope 0.0064, output aligned with initial hidden response",
+  "T": "ceil(1.5*t_star/eta)",
+  "follow": "ceil(5/eta)",
+  "cost": "eta*charged_steps*Delta"
+}

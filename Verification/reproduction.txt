@@ -1,0 +1,139 @@
+Running unknown
+E1 2 0 informed 2105 holds [1587. 1384. 1659. 1520. 1820. 1642.    0. 1825. 2045.] costs [1.875 1.875 1.999 1.999 1.95  1.95  0.    1.973 1.775] flags (array([0., 1., 2., 3.]), array([4092,    2,    1,    1])) seconds 7.6
+E1 2 1 informed 2027 holds [1774. 1658. 1668. 1526. 1831. 1636.    0. 1841. 2048.] costs [1.875 1.875 1.922 1.922 1.878 1.878 0.    1.9   1.719] flags (array([0., 1., 2.]), array([4093,    1,    2])) seconds 0.3
+E1 2 2 informed 1970 holds [1881. 1786. 1539. 1439. 1805. 1640.    0. 1805. 2047.] costs [1.875 1.875 1.896 1.896 1.832 1.832 0.    1.847 1.654] flags (array([0., 1., 2.]), array([4066,   16,   14])) seconds 0.3
+E1 3 0 informed 8228 holds [ 666.    0. 1434.  399. 1645.  107.    0. 1831. 2048.] costs [7.031 7.031 7.845 7.845 7.695 7.695 0.    7.714 7.242] flags (array([0., 1., 2.]), array([4088,    6,    2])) seconds 0.6
+E1 3 1 informed 7498 holds [1.795e+03 1.000e+00 1.450e+03 2.740e+02 1.660e+03 5.000e+01 0.000e+00
+ 1.791e+03 2.048e+03] costs [7.031 7.031 7.116 7.116 7.011 7.011 0.    7.029 6.611] flags (array([0.]), array([4096])) seconds 0.6
+E1 3 2 informed 7030 holds [2023.   43. 1364.  478. 1582.  136.    0. 1769. 2048.] costs [7.031 7.031 6.867 6.867 6.62  6.62  0.    6.591 6.174] flags (array([0., 1., 2.]), array([4076,   12,    8])) seconds 0.6
+Running dense
+All dense-network finite-difference checks passed.
+0 5000 1 tanh pass fraction [0.01  1.    1.    1.    0.999] time 12.5
+0 5000 1 relu pass fraction [0.    1.    1.    1.    0.578] time 13.8
+0 5000 2 tanh pass fraction [0.    1.    0.984 1.    0.869] time 16.0
+0 5000 2 relu pass fraction [0.    0.914 0.    0.312 0.013] time 17.6
+0 5000 3 tanh pass fraction [0.    0.998 0.    0.812 0.283] time 20.2
+0 5000 3 relu pass fraction [0.    0.186 0.    0.    0.   ] time 22.0
+0 15000 1 tanh pass fraction [0.    1.    1.    1.    0.167] time 23.7
+0 15000 1 relu pass fraction [0.    0.991 0.944 0.961 0.   ] time 25.0
+0 15000 2 tanh pass fraction [0.   0.18 0.   0.   0.  ] time 27.3
+0 15000 2 relu pass fraction [0. 0. 0. 0. 0.] time 28.9
+0 15000 3 tanh pass fraction [0. 0. 0. 0. 0.] time 31.7
+0 15000 3 relu pass fraction [0. 0. 0. 0. 0.] time 33.7
+1 5000 1 tanh pass fraction [0.038 0.999 1.    1.    1.   ] time 35.3
+1 5000 1 relu pass fraction [0.   1.   1.   1.   0.44] time 36.6
+1 5000 2 tanh pass fraction [0.    0.998 0.984 1.    0.883] time 38.8
+1 5000 2 relu pass fraction [0.    0.958 0.    0.366 0.008] time 40.5
+1 5000 3 tanh pass fraction [0.    0.997 0.    0.883 0.354] time 43.1
+1 5000 3 relu pass fraction [0.    0.224 0.    0.    0.   ] time 44.9
+1 15000 1 tanh pass fraction [0.    1.    0.999 1.    0.16 ] time 46.6
+1 15000 1 relu pass fraction [0.    0.999 0.981 0.976 0.   ] time 48.0
+1 15000 2 tanh pass fraction [0.    0.187 0.    0.    0.   ] time 50.3
+1 15000 2 relu pass fraction [0. 0. 0. 0. 0.] time 51.9
+1 15000 3 tanh pass fraction [0. 0. 0. 0. 0.] time 54.7
+1 15000 3 relu pass fraction [0. 0. 0. 0. 0.] time 56.7
+Running geometry
+E3 99200 paths. Boundary at .0085: [0.0085, 0.05667354416085077, 0.08651083603389415, 119.99999999999962]
+E3 elapsed 15.34
+E4
+                   contact  retained  shrink_integral
+d clock                                             
+2 on_pull             1.0       1.0         4.865483
+  on_pull_scaled      0.0       0.0        12.499094
+  round               0.0       0.0        12.500000
+  round_scaled        1.0       1.0         4.864504
+3 on_pull             1.0       1.0         1.856898
+  on_pull_scaled      0.0       0.0        10.630273
+  round               0.0       0.0        10.625000
+  round_scaled        1.0       1.0         1.855954
+E4 elapsed 7.34
+E5 2 0.01 4.631097004410094e-08 [141 157 171 178 186 189 191 194 196 202 209 226 240 512]
+E5 2 0.0025 4.631097004410094e-08 [107 137 170 191 210 218 222 229 238 247 264 284 310 512]
+E5 2 0.000625 4.631097004410094e-08 [ 46  91 150 193 223 232 256 276 295 317 340 391 436 512]
+E5 3 0.01 0.08651083603389415 [  0   0   6  29 109 177 264 323 377 471 500 512 512 512]
+E5 3 0.0025 0.08651083603389415 [  0   0   0   1  42 135 265 387 466 511 512 512 512 512]
+E5 3 0.000625 0.08651083603389415 [  0   0   0   0   0  48 269 475 510 512 512 512 512 512]
+E5 4 0.01 0.2551734808568179 [  0   0   0   4  46 119 232 365 442 501 512 512 512   0]
+E5 4 0.0025 0.2551734808568179 [  0   0   0   0   5  67 247 452 506 512 512 512 512   0]
+E5 4 0.000625 0.2551734808568179 [  0   0   0   0   0   3 245 501 512 512 512 512 512   0]
+E5 5 0.01 0.39114033016886907 [  0   0   0   0  22  99 249 404 481 511 512 512 512   0]
+E5 5 0.0025 0.39114033016886907 [  0   0   0   0   0  24 236 473 511 512 512 512 512   0]
+E5 5 0.000625 0.39114033016886907 [  0   0   0   0   0   0 252 512 512 512 512 512 512   0]
+E5 6 0.01 0.49122419231368986 [  0   0   0   0  14  84 237 398 496 512 512 512 512   0]
+E5 6 0.0025 0.49122419231368986 [  0   0   0   0   0  14 252 491 512 512 512 512 512   0]
+E5 6 0.000625 0.49122419231368986 [  0   0   0   0   0   0 235 512 512 512 512 512 512   0]
+E5 elapsed 3.11
+Running followup
+E5 supplemental range 0.01 [ 27  81 117 130 260 280 288 320 340 386 422]
+E5 supplemental range 0.0025 [  1  14  49  76 344 374 396 432 462 499 506]
+E5 supplemental range 0.000625 [  0   0   7  22 471 490 498 507 511 512 512]
+E1 fresh 2 0 0.01 holds [1651. 1833. 1813. 1852.] costs [2.00395 2.13087 1.94972 1.97198] seconds 7.2
+E1 fresh 2 1 0.01 holds [1662. 1812. 1816. 1853.] costs [1.92323 2.03288 1.87984 1.89849] seconds 0.2
+E1 fresh 2 1 0.0025 holds [1638. 1824. 1782. 1827.] costs [1.79519 1.84641 1.78138 1.79034] seconds 0.8
+E1 fresh 2 1 0.000625 holds [1673. 1848. 1812. 1858.] costs [1.74324 1.76863 1.73502 1.73947] seconds 3.0
+E1 fresh 2 2 0.01 holds [1551. 1761. 1769. 1840.] costs [1.90962 2.11229 1.82588 1.86377] seconds 0.2
+E1 fresh 3 0 0.01 holds [1417. 1741. 1651. 1811.] costs [7.83047 8.5612  7.70517 7.92044] seconds 0.5
+E1 fresh 3 1 0.01 holds [1458. 1761. 1639. 1774.] costs [7.13928 7.7222  6.99871 7.16057] seconds 0.5
+E1 fresh 3 1 0.0025 holds [1446. 1824. 1650. 1818.] costs [6.79533 7.07266 6.76661 6.84617] seconds 1.6
+E1 fresh 3 1 0.000625 holds [1486. 1830. 1694. 1846.] costs [6.67368 6.81231 6.6622  6.70205] seconds 6.2
+E1 fresh 3 2 0.01 holds [1327. 1714. 1571. 1784.] costs [6.80197 7.77794 6.5876  6.89047] seconds 0.5
+Running exchange
+Duration replays passed: 2 0 0.01
+Duration replays passed: 2 1 0.000625
+Duration replays passed: 2 1 0.0025
+Duration replays passed: 2 1 0.01
+Duration replays passed: 2 2 0.01
+Duration replays passed: 3 0 0.01
+Duration replays passed: 3 1 0.000625
+Duration replays passed: 3 1 0.0025
+Duration replays passed: 3 1 0.01
+Duration replays passed: 3 2 0.01
+Running allowance
+validation 2 0 0.01 2 2048 1651 1833 1866
+validation 2 0 0.01 8 2048 1813 1852 1856
+validation 2 1 0.000625 2 2048 1673 1848 1853
+validation 2 1 0.000625 8 2048 1812 1858 1858
+validation 2 1 0.0025 2 2048 1638 1824 1832
+validation 2 1 0.0025 8 2048 1782 1827 1832
+validation 2 1 0.01 2 2048 1662 1812 1825
+validation 2 1 0.01 8 2048 1816 1853 1857
+validation 2 2 0.01 2 2048 1551 1761 1818
+validation 2 2 0.01 8 2048 1769 1840 1847
+validation 3 0 0.01 2 2048 1417 1741 1802
+validation 3 0 0.01 8 2048 1651 1811 1826
+validation 3 1 0.000625 2 2048 1486 1830 1843
+validation 3 1 0.000625 8 2048 1694 1846 1848
+validation 3 1 0.0025 2 2048 1446 1824 1836
+validation 3 1 0.0025 8 2048 1650 1818 1824
+validation 3 1 0.01 2 2048 1458 1761 1791
+validation 3 1 0.01 8 2048 1639 1774 1777
+validation 3 2 0.01 2 2048 1327 1714 1787
+validation 3 2 0.01 8 2048 1571 1784 1809
+new 3 1 0.01 2 4096 2921 3554 3622
+Running analyse
+unknown complete
+dense complete
+grid complete
+depth complete
+Running audit
+Full factor ODE / finite differences, max absolute differences: [3.04432035e-10 9.45779277e-09 4.74348791e-08 8.81803430e-08
+ 9.88083428e-08 1.48183021e-10]
+30 deterministic thresholds cross-checked forward.
+Pilot data replay and least-squares fits passed. Matched costs verified on all histories.
+All binomial intervals cross-checked against SciPy.
+Dense arms share the change state. All 783,360 checkpoint evaluations re-aggregated.
+Independent direct SGD replay passed for 24 trajectories. Endpoint logic checked for all arms.
+Geometric-gap optimization checked against explicit safe steps at all 15 depth/step settings.
+Equal-allowance check passed. All 22,528 pair budgets and all 12,288 fresh outcomes verified.
+PASS
+Running paper_tables
+Produced 8 LaTeX table bodies.
+Running figures
+Exported Fig5
+Exported Fig6
+Exported Fig8
+Running extra_figures
+Exported FigS6
+Exported FigS7
+Matching data and table files 41 of 41
+Completed in 197.8 seconds

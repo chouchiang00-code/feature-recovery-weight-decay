@@ -1,0 +1,49 @@
+{
+  "experiment": "9, by-withdrawal first-passage calibration under a maximum-rate burst",
+  "master_seed": 2026120901,
+  "rng": "numpy.default_rng (PCG64)",
+  "cell_order": "s0 outer, lambda inner, with one independent SeedSequence child per cell",
+  "s0": [
+    0.02,
+    0.05,
+    0.15
+  ],
+  "lambda": [
+    0.0075,
+    0.02,
+    0.06
+  ],
+  "budget_ratios": [
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "n_per_cell": 1024,
+  "g": 1.5,
+  "m": -0.5,
+  "sigma": 0.5,
+  "eta": 0.02,
+  "u_minus": 0.004,
+  "u_bar": 0.1,
+  "w_rec": 0.5,
+  "theta0_init": -0.5,
+  "theta_init": "s0",
+  "rho_init": "s0",
+  "commitment_steps": 0,
+  "event": "first post-update step (1-based) with theta*rho > w_rec",
+  "budget_unit": "nominal additional pulls = (u_bar-u_minus) * burst steps",
+  "probability_curve": "within cell, all budgets use prefixes of the same trajectories",
+  "censoring": "blank first_cross_step means no event by max_steps; blank quantile/bound means unobserved at max_steps",
+  "probability_ci": "pointwise 95% Wilson with z=1.96",
+  "quantile": "empirical inverse CDF, order ceil(q*n) among all n trajectories",
+  "median_ci": "pointwise binomial order statistics with ranks qbinom(.025,n,.5) and qbinom(.975,n,.5)+1 (one-based)",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1"
+}

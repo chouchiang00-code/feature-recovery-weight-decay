@@ -1,0 +1,41 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 2026121711,
+  "n": 1024,
+  "steps": [
+    0.02,
+    0.005,
+    0.001,
+    0.00025,
+    6.25e-05
+  ],
+  "scipy": "1.18.1",
+  "target_p": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "init": {
+    "tag": "d2",
+    "factors": [
+      0.08,
+      0.08
+    ],
+    "lam": 0.01,
+    "b0": -0.25,
+    "m": -0.65,
+    "g": 1.5,
+    "base": 0.00625,
+    "cap": 0.1,
+    "sigma": 0.5
+  },
+  "bias": [
+    -0.25,
+    -0.65
+  ],
+  "horizon": "ceil(2*t_star/eta)",
+  "time": "eta times first positive Q(+)",
+  "bound_delta": 0.05,
+  "event": "Every post-update. Censoring code -1."
+}

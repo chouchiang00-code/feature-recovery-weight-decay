@@ -1,0 +1,76 @@
+Archive checks passed for 384 files.
+Mean absolute entry errors, percentage points
+0.01 1.4808956872628405 max 5.859375
+0.0025 1.3239919909975884 max 5.6640625
+0.000625 1.0833201147018219 max 4.8828125
+Primary summary and analytic checks passed
+{'cells': 212, 'numeric_checks': 117100, 'paired_contrasts': 315, 'rates': 1434, 'records': 106624}
+Ordered file digest a3c2a3c6a8522ae204b1c39c0647aedafcd375df46c215de25c8397e94a023b1
+First maximum, failure maximum, hit minimum, hold minimum
+-0.0269894287109375 -0.02087965937776037 0.028656566618019755 0.028281729721735278
+Concentrated / equal / Gaussian error bound
+0.00015625 0.00070556640625 2.2359919032472026e-05
+PASS  Checkpoints: 8,320 histories by arm, 50 summaries, 160 paired differences and SEs
+PASS  Nominal 0.1, cells 10, range 7.68% to 12.76%, Wilson coverage count 7
+PASS  Nominal 0.5, cells 10, range 45.96% to 53.91%, Wilson coverage count 8
+PASS  Nominal 0.9, cells 16, range 87.63% to 91.41%, Wilson coverage count 15
+PASS  Decay controls, calibration intervals, nested deadline totals and errors
+PASS  Transverse crossing: covariance, 65,536 paired histories, all 64 cells and budgets
+PASS  Critical window: first passage, hold, pathwise costs, paired SEs, 46 cells and 114,688 histories
+PASS  Numerical Hessian checks and witnesses for the equality, moving boundary, parity and first-passage cases
+PASS  All 16 policies, 512 training histories with two clocks, 16 error summaries, 32 comparisons
+PASS  New branch validation: 1,024 paired runs in eight blocks, 4,096 records, 12 paired summaries and four diagnostics
+PASS fixed 14 x 128 action logs, costs, alarms, row-oracle identity
+PASS shuffle 14 x 128 action logs, costs, alarms, row-oracle identity
+PASS second 14 x 128 action logs, costs, alarms, row-oracle identity
+PASS original digits state masks, strict and final events, costs and rewards
+PASS followup digits state masks, strict and final events, costs and rewards
+PASS 112 paired contrasts, standard errors and bootstrap intervals
+PASS hidden-change contrasts and alarms
+PASS new plot inputs
+Leave-one-unit-out ranges for pulse minus comparator
+   mode comparator  units    margin  min_omit_one  max_omit_one
+  fixed       base    128  0.147722      0.144037      0.150040
+  fixed    release    128 -0.017270     -0.019098     -0.015127
+  fixed    swapped     64  0.023505      0.018892      0.026590
+shuffle       base    128  0.029652      0.024682      0.030786
+shuffle    release    128 -0.094927     -0.098697     -0.093123
+shuffle    swapped     64 -0.002946     -0.004979     -0.000792
+ second       base    128  0.110347      0.108001      0.112385
+ second    release    128 -0.026228     -0.028209     -0.023630
+ second    swapped     64  0.003046     -0.000510      0.005319
+ digits       base    256  0.444802      0.442824      0.446323
+ digits    release    256 -0.084395     -0.087896     -0.081210
+Checked digits 9 rows
+Checked jester 11 rows
+Checked fractions 5 rows
+Checked hidden 7 rows
+Checked extraDigits 9 rows
+Checked thresholds 9 rows
+PASS all 205 numeric entries in 6 tables
+Checked contact 5 rows
+Checked ptime 10 rows
+Checked allp 10 rows
+Checked distinct 3 rows
+Checked adaptive 4 rows
+Checked slack 8 rows
+Checked midpoint 6 rows
+Checked repeat 10 rows
+Checked profile 12 rows
+PASS 505 additional entries in 9 tables. All 15 tables checked.
+
+Waiting ODE check 121 cases, maximum absolute errors time, cost, gap, slope, intercept: [1.82858173e-11 1.66733294e-12 7.77267140e-13 7.39186490e-13
+ 1.30784272e-13]
+Independent covariance ODE and analytic contact passed
+gamma, contact time, timing scale, slope at contact 0.08872275308264355 18.032550968017627 17.534312096569042 0.5840953203540814
+baseline contraction margin, post-pulse margin 0.0006249999999999988 0.0005585937499999992
+Pass counts [(0.1, 1578, 72, 9.375), (0.5, 1803, 382, 49.739583333333336), (0.9, 2027, 684, 89.0625)]
+en 57 labels. Outside page: [] Overlaps: []
+PASS 11 layouts, 27 numeric exports and all figure inputs from 42 files
+PASS calibration, paired gains, entry times, 96 critical errors and 6 midpoint intervals
+PASS 10 clock and metric contrasts, 3,072 digits histories and 15,363,072 state assessments
+PASS rating shortfalls and gains on all three Jester designs
+PASS relative growth and threshold, six matched schedules, 121 waits, 36 calibration errors and 10 entry distributions
+PASS exchanged times, heat map bins, conditional lag distributions and 2,048-pair contrast
+PASS 30 paired rating intervals and duration profiles for all 12 digits policies
+Predictions checked: 36 regular pulses, 96 nested deadlines, 1 inaccessible seed

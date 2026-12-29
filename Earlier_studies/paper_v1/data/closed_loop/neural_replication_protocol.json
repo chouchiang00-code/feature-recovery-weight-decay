@@ -1,0 +1,110 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 202612171215,
+  "environments": {
+    "bit": {
+      "training_class_counts": [
+        4,
+        4
+      ],
+      "gamma": 1.5,
+      "origin_rate_base": -0.0006249999999999988,
+      "origin_rate_cap": 0.14,
+      "n": 192,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "871b97cdd05c490850cbdd253fb1ca937aa58694e9eb0de29760ffb452f655e9"
+    },
+    "majority": {
+      "training_class_counts": [
+        4,
+        4
+      ],
+      "gamma": 1.299038105676658,
+      "origin_rate_base": -0.001881011839520887,
+      "origin_rate_cap": 0.11990381056766582,
+      "n": 192,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "a0e04dd94b0240dc60fd554c01afffa0f850193332a5f3c7f87beb17141a2449"
+    },
+    "parity": {
+      "training_class_counts": [
+        4,
+        4
+      ],
+      "gamma": 0.0,
+      "origin_rate_base": -0.01,
+      "origin_rate_cap": -0.01,
+      "n": 192,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "32e37885bd1f8d790e1ec74cf63fcb2224d61a666376556fe5133f1061f0fbbd"
+    },
+    "digits": {
+      "sklearn": "1.9.1",
+      "training_class_counts": [
+        125,
+        129
+      ],
+      "test_class_counts": [
+        53,
+        53
+      ],
+      "train_split_index": 1257,
+      "scale": 19.316041268180758,
+      "data_sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443",
+      "gamma": 1.6842871977054525,
+      "origin_rate_base": 0.0005267949856590792,
+      "origin_rate_cap": 0.15842871977054526,
+      "n": 128,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "1340ac56f901469d139a5fc3c8e2d51cdcc7899076087c924d0715ab2c0aefb3"
+    },
+    "branch": {
+      "transition": [
+        0.1,
+        0.9
+      ],
+      "entry_cost": 0.35,
+      "n": 128,
+      "cap": 0.25,
+      "duration": 8000,
+      "window": 32000,
+      "commit": 2500,
+      "tail": 5000,
+      "lambda": 0.009,
+      "width": 8,
+      "oracle": 0.20750000000000002,
+      "state_sha256": "dcf5fbbd5f0d8139066d4f7ef902f299877038dc0465978270df9c42fcba4a20"
+    }
+  },
+  "change": "Independent draws. Unchanged task definitions, train/test split and estimands.",
+  "radial": "Finite population average at one nonzero hidden unit along a signal-aligned ray."
+}

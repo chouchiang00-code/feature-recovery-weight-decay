@@ -1,0 +1,16 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "pandas": "3.0.1",
+  "name": "Fig5",
+  "summary": "Finite-time crossing and the dependence on product depth",
+  "width_pt": 448.0,
+  "height_pt": 364,
+  "font": "Arial",
+  "source_files": {
+    "tables/E3_rates.csv": "8acc96413c36e3a8b841637a80134005551ace5ed00bd3509524fe2533fa24e7",
+    "tables/E5_midpoints.csv": "4649a2f50e0a262fa60c1c2b1334e869657b6901412ce55416e0cddc604b7e4d"
+  },
+  "matplotlib": "3.11.2"
+}

@@ -1,0 +1,29 @@
+{
+  "article": "FigS4",
+  "figure": "Ranking the same histories under different checks",
+  "description": "Original tasks are compared on duration above threshold, final qualification, four assessment grids, and batch variation. In a separate two-stage study, the 21-check advantage of late over early exploration depends on when follow-up starts.",
+  "source": "figures/final/Fig6.pdf",
+  "width_mm": 130.743,
+  "height_mm": 132.292,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 85,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "checks/checkpoint_pairs.csv": "bea0ed6dee6f882adaa058be14795af4dbbbd224a56e0a6429e265f3418ecf1e",
+    "checks/checkpoint_summary.csv": "ecc8df175fd875e07f00f87a0722c84671cf9a41a74813428417d2f5ba59311b",
+    "checks/holdout_summary.csv": "c2263eb9f67db06ac77161a8d36921daabfe76f304aa8a1b2ec1008a3c1bb015"
+  },
+  "value_files": {
+    "figures/data/FigS4_tasks.csv": {
+      "rows": 20,
+      "sha256": "3b2ace153cff1c5ea4b4811b308b32b04ea2328e22ae8ad2a8267c2e05c2cafb"
+    },
+    "figures/data/FigS4_new_pairs.csv": {
+      "rows": 12,
+      "sha256": "2301d8b1c534538e06f7ac6b24604e3386d4791540cf0db06d450ada0b15fb80"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "article": "Fig3",
+  "figure": "Choosing a pulse for a target retention probability",
+  "description": "Two equal factors. The 90 percent target requires 2,027 updates at the cap. Both decisions remained correct for 684 of 768 paired runs at all 501 assessed states.",
+  "source": "figures/final/PulseFlow.pdf",
+  "source_sha256": "832abb0d0f658b1f031ae9ba8941fd115d2d31751536969270b3fbe250b49583",
+  "font": "Arial and Latin Modern",
+  "renderer": "XeLaTeX and TikZ",
+  "inputs_sha256": {
+    "paper_v1/data/closed_loop/frontier_protocol.json": "2aea11a5a92472ee211420b10da94a26c90b112b5cb9646459e6334e02d832ba",
+    "paper_v1/data/closed_loop/frontier_runs.csv": "b2673d222fe2c16f05ee458ab7e2138a90ff1c928a295f5eca00150d3014d6f1",
+    "paper_v1/data/closed_loop/frontier_summary.csv": "1291aeca8a4d1a9f7e6618fbaa121107e092c28b90ce7d5bf565280c3c853c3d",
+    "figures/flow/PulseFlow.tex": "c224060837a8e06e5fd59d73d4ea94a7db3a451720cfef64837f75f520bbcd31",
+    "figures/flow/PulseFlow.boxes.json": "3c3ab82c0c5efd0a583d653bb7aa69e0dfbe7287fe13ebe8a008a932c4a528f4",
+    "figures/flow/PulseFlow.svg": "ddf19fe5259951dc05c300bf479dc0d4e1c7911528f6ac2d08e28685ac6f155d",
+    "figures/flow/pulse_values.csv": "e4e458281d7cc2fdd5eb4d293f0262066ea2e3c97fcc89088de4859506a405f7"
+  },
+  "value_files": {
+    "figures/data/Fig3_pulse.csv": {
+      "rows": 3,
+      "sha256": "e4e458281d7cc2fdd5eb4d293f0262066ea2e3c97fcc89088de4859506a405f7"
+    }
+  },
+  "text_elements": 57,
+  "min_text_pt": 8.0,
+  "width_mm": 130.743,
+  "height_mm": 105.128,
+  "spill": [],
+  "check_text_pairs": []
+}

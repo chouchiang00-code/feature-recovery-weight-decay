@@ -1,0 +1,34 @@
+{
+  "article": "Fig2",
+  "figure": "Contact, withdrawal and the price of waiting",
+  "description": "The balanced two-factor trajectory first touches the decision line when the feature reaches 0.5841. The baseline after a small extension leads to the informative state. Waiting 120 time units raises contact cost from 1.691 to 1.781.",
+  "source": "figures/final/Fig1.pdf",
+  "width_mm": 130.743,
+  "height_mm": 112.536,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 74,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "figures/derived/policy_contact.csv": "05c02283f585b500405fb26b3f11df986ee8bb3dbdac92243923dcc224cf60be",
+    "figures/derived/policy_trajectories.csv": "20310cbec2dd7a5abccbc5913a659e8a97c906b84bd2035235b73ed39240338a",
+    "figures/derived/waiting_contact.csv": "a8aa7404249fdcf2351b6c2c77ace91405cc6388bcdeb5c48d196aaa49b4abe0",
+    "figures/review/checks/policy_numerics.json": "b0e0578ea2d94beb050270c40551ff5f9b3f60aaba631f5abd64030397242c20"
+  },
+  "value_files": {
+    "figures/data/Fig2_paths.csv": {
+      "rows": 1733,
+      "sha256": "84912056f96a64d20b06bc9ed7bb582935adfe6637e5e4e5254bb2a5d47cddb8"
+    },
+    "figures/data/Fig2_contact.csv": {
+      "rows": 663,
+      "sha256": "c7b2b2081baa59303c1061f3cb42ea047fe40848d03657e6d0fbec1dfcc4310f"
+    },
+    "figures/data/Fig2_wait.csv": {
+      "rows": 121,
+      "sha256": "a8aa7404249fdcf2351b6c2c77ace91405cc6388bcdeb5c48d196aaa49b4abe0"
+    }
+  }
+}

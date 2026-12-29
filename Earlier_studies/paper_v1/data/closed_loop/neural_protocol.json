@@ -1,0 +1,118 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seed": 202612171213,
+  "environments": {
+    "bit": {
+      "training_class_counts": [
+        4,
+        4
+      ],
+      "gamma": 1.5,
+      "origin_rate_base": -0.0006249999999999988,
+      "origin_rate_cap": 0.14,
+      "n": 192,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "5db1fc2d478773dc52ebb5bc8296f2bd47dfccfa1c99ac8291f88f38cbacad9b"
+    },
+    "majority": {
+      "training_class_counts": [
+        4,
+        4
+      ],
+      "gamma": 1.299038105676658,
+      "origin_rate_base": -0.001881011839520887,
+      "origin_rate_cap": 0.11990381056766582,
+      "n": 192,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "593daafed1761a7e5a479a23290c1678503678a61ff643668f60fd9ed6dfbe09"
+    },
+    "parity": {
+      "training_class_counts": [
+        4,
+        4
+      ],
+      "gamma": 0.0,
+      "origin_rate_base": -0.01,
+      "origin_rate_cap": -0.01,
+      "n": 192,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "aef9096da397af0efa11f69a5649c06960a8353978becb0785b33444da194664"
+    },
+    "digits": {
+      "sklearn": "1.9.1",
+      "training_class_counts": [
+        125,
+        129
+      ],
+      "test_class_counts": [
+        53,
+        53
+      ],
+      "train_split_index": 1257,
+      "scale": 19.316041268180758,
+      "data_sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443",
+      "gamma": 1.6842871977054525,
+      "origin_rate_base": 0.0005267949856590792,
+      "origin_rate_cap": 0.15842871977054526,
+      "n": 128,
+      "cap": 0.1,
+      "duration": 3000,
+      "window": 12000,
+      "commit": 5000,
+      "tail": 5000,
+      "lambda": 0.01,
+      "width": 16,
+      "oracle": 0.425,
+      "state_sha256": "4bf000e0ca7d3fa3df7ead868c3edb501427188871ade368c31b63404509f928"
+    },
+    "branch": {
+      "transition": [
+        0.1,
+        0.9
+      ],
+      "entry_cost": 0.35,
+      "n": 128,
+      "cap": 0.25,
+      "duration": 8000,
+      "window": 32000,
+      "commit": 2500,
+      "tail": 5000,
+      "lambda": 0.009,
+      "width": 8,
+      "oracle": 0.20750000000000002,
+      "state_sha256": "af72247449a231ca6d06f1a16dfb9cac46892b1a2bb92a24c2bf8a09f94503fa"
+    }
+  },
+  "eta": 0.02,
+  "u_base": 0.00625,
+  "m": -0.65,
+  "g": 1.5,
+  "sigma": 0.5,
+  "initial_sd": 0.075,
+  "check_every": 250,
+  "primary": "greedy expected return >= 0.9 of optimum at every common check",
+  "exposure": "window closes for all arms at the start of follow-up",
+  "learned_params": "all weights and output bias; weight decay excludes bias"
+}

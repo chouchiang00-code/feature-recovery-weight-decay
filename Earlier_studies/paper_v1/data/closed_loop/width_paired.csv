@@ -1,0 +1,7 @@
+width,eta,n,a,b,hold,hold_se
+4,0.01,256,pulse,baseline,0.4453125,0.031123364739703004
+4,0.01,256,pull_only,baseline,1.0,0.0
+4,0.01,256,pulse,pull_only,-0.5546875,0.031123364739703004
+16,0.01,256,pulse,baseline,0.53125,0.03125
+16,0.01,256,pull_only,baseline,1.0,0.0
+16,0.01,256,pulse,pull_only,-0.46875,0.03125

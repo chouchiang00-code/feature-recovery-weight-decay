@@ -1,0 +1,36 @@
+# Design of the five new studies
+
+This is a local analysis plan written before running these five numerical studies on 29 December 2026. It is not a registered protocol. Earlier product, digits, and Jester results were available when choosing this design. All effects are descriptive. Preserve every run, including failures, all settings and all policies. Archive changes or follow-ups separately. All trials are simulated, including rewards on real digit inputs. No test split, future reward or unchosen reward may inform an action. A replicate denotes a training stream, not a person. Use paired potential outcomes across arms within a cell. Estimate Monte Carlo uncertainty pointwise, conditional on the indicated design. No dichotomous significance claims or selection by a test.
+
+## Common model
+
+With x uniform on {-1,1}, r=m+gx+sigma Z, Z standard normal, the safe reward is zero. A pull is U < u if the score is nonpositive and U < 1-u otherwise. The baseline and cap for u are 1/160 and 0.1. Use eta=0.01 unless indicated. SGD updates all parameters simultaneously. No intercept decay. The balanced product uses b+s^d x and the single-factor gradient s^(d-1) x. Default (m,g,sigma)=(-.65,1.5,.5). Cost=eta times sum(u-u_min) above baseline. Count first strict positive favorable score, entry into the strict two-sign region, state at deadline, uninterrupted retention (deadline and 5000 more baseline updates), pulls and conditional reward as relevant. Never count a missing contact as occurring at the deadline.
+
+## E1. Unknown rewards
+
+A known onset, unknown m, g, sigma. Use the table's two and three factors at (.08,.0100) and (.12,.0085) for (s,lambda), b=-.25. World order (-.55,1.40,.50), (-.65,1.50,.50), (-.70,1.58,.85). Per scenario 2048 independent training streams. N=3500 or 13000, respectively. For each d use common fixed reference durations 2000 or 7500, chosen before running, independent of the world. Four feasible arms:
+1. Fixed early cap.
+2. Same total spread over N.
+3. Estimate m, g and residual scale from observed rewards in a paid prefix at the cap, then run the cap for the 90% duration forecast from the current state.
+4. The same prefix and forecast, spread the remaining expenditure over the remaining steps. Split using only information available at the end of the prefix.
+Use 200 and 800 pilot steps on the same histories. Use intercept and slope from the two conditional means and pooled within-context residual variance. If either context lacks data or variance is undefined, fall back to the balance of the fixed duration. Clamp negative forecasts to 0 and overlong ones to the remaining horizon, use the horizon if no predicted crossing. Once the pilot has attained both signs, no additional allocation is needed. Extra references are baseline, an informed duration from the initial state, and a state-only pulse stopped on attaining a positive safety margin of .15 or at N. Record estimated parameters, budgets including pilot, first entry and retention. Main comparison is the difference in retention within each matched pair. Also show deviations from target. No claim that a random fitted budget is a fixed-budget guarantee.
+
+## E2. Fully connected classifiers for an action score
+
+Use sklearn digits 0 and 1 with two fixed, separately permuted stratified splits, 53 evaluation images per class, no transfer of normalization statistics from evaluation. Center by the balanced training mean and scale to balanced mean squared norm three. Sample a uniform class and a training image within class. Use m=-.65, g=0 for 5000 or 15000 steps, then g=1.5, sigma=.5 throughout. Ordinary dense networks with 1, 2 or 3 hidden layers of width 16, trained hidden and output biases, tanh or ReLU, independent Xavier-uniform matrix entries, all weight matrices subject to decay .01. No weight tying. Use 128 paired runs per split, duration, depth and activation. Policies: unchanged, early, late, uniform (3000 cap steps equivalent over 12000 rounds), and permanent reduction of decay to .001 at change with baseline exploration. Follow for 5000 additional updates. Primary metric is the fraction of 51 checks spaced 100 steps apart, including both endpoints, passing 90% of the balanced oracle greedy value. Also archive final pass, all checks, gap, conditional return, pulls, costs, initialization and change diagnostics. Pairing within split. Pool equally across the two fixed splits, report each split separately too. Do not call checkwise success uninterrupted retention.
+
+## E3. Finite-horizon map
+
+At d=3 and b=m, use 31 starting factors .02 to .17 by .005 and 25 decays .004 to .016 by .0005. For each cell run 128 independent histories under 12000 cap steps then 5000 baseline steps. Compare first favorable crossing and strict retention. Overlay the small unstable root and the distinct finite-time deterministic boundary obtained by integrating the cap field backward from s_b=(-m)^(1/d). Neither curve predicts retention by itself. No spatial interpolation of observed rates.
+
+## E4. Timing and cumulative size of shrinkage
+
+Under baseline exploration, b=m, use the two initializations and decays of E1. Use 1024 paired histories over 120000 updates and 5000 more for retention. Compare fixed lambda each round, fixed lambda only on a pull, lambda times the mean current pull probability each round, and lambda divided by the mean current pull probability only on a pull. Mean pull probability is averaged over contexts at the pre-update state. The last two controls match conditional expected shrinkage at a given state to pull-only and round-wise decay, respectively. These matches preserve neither pathwise totals nor variance. Report realized shrinkage, strict entry and retention. No exploration changes.
+
+## E5. Depth and finite-time threshold
+
+Use b=m, common lambda=.0085, d=2,...,6, cap time T=120 and eta=.01,.0025,.000625. Predict s_T by backward integration. Center a fixed grid of ratios [.85,.90,.94,.96,.98,.99,1,1.01,1.02,1.04,1.06,1.10,1.15] at s_T and also test a fixed initial slope .001 at each depth. Use 512 independent paired histories per depth and step size, common across starts. First favorable crossing by T is the endpoint. While blind, skip geometrically distributed gaps of safe updates by applying their exact multiplicative decay. Estimate a descriptive half-crossing level by monotone least-squares fitting and linear interpolation within observed support only. Use paired resampling of trajectories, record unbracketed resamples. Distinguish the infinite-time growth root from a finite-time probability contour. Depth two has no positive lower growth root at the common decay.
+
+## Analysis
+
+Pointwise 95% Wilson intervals for single binary proportions. Primary paired differences use stream-level contrasts with paired standard errors and/or percentile bootstrap intervals with at least 2000 draws. Label perfect rates and degenerate differences explicitly. No inference across digit populations from repeated training. Keep full grids in machine-readable files, check equivalence of matched costs and all subset relationships, verify gradient and boundary calculations independently and rerun the new studies from the frozen protocol.

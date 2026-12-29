@@ -1,0 +1,29 @@
+{
+  "article": "FigS1",
+  "figure": "A correct endpoint can hide interruptions",
+  "description": "The stationary sign margin changes sign between widths 3 and 4. At width 4 and step 0.01 all 256 histories finish correctly, but only 114 stay correct throughout. Matching the conditional mean of decay produces the same retention count at both tested widths.",
+  "source": "figures/final/Fig2.pdf",
+  "width_mm": 130.743,
+  "height_mm": 117.122,
+  "font": "Arial",
+  "min_text_pt": 8.0,
+  "matplotlib": "3.11.2",
+  "text_elements": 95,
+  "spill": [],
+  "check_text_pairs": [],
+  "inputs_sha256": {
+    "checks/decay_summary.csv": "03681f3d13d15f120232eb1b7e7431c0ffb9424c556fcad54fa6891b4096ee62",
+    "figures/derived/width_policy.csv": "308a6951b9d34555dce053b8520533ed1b200c51195cc537760c3ea19c537e6d",
+    "paper_v1/data/closed_loop/width_runs.csv": "c11f090bcf21e18aee87ddca60dcfa290c24b1de11df279565c859df48c0c76d"
+  },
+  "value_files": {
+    "figures/data/FigS1_width.csv": {
+      "rows": 16,
+      "sha256": "0028549a94f9bea77ca1a1a1d3e8a66581edde9cb3ffc38bb185abefe8fb5c84"
+    },
+    "figures/data/FigS1_decay.csv": {
+      "rows": 8,
+      "sha256": "5e1549e27f960d8ea59b2cb982045b284b2989c075050f41177e4570e735a5b2"
+    }
+  }
+}

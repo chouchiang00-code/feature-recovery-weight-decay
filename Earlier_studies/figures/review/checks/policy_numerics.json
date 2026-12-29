@@ -1,0 +1,55 @@
+{
+  "Fig1": {
+    "t_star": 18.032550968017638,
+    "w_star": 0.584095320354082,
+    "fixed_time": 18.715167043185495,
+    "overestimate_pct": 3.785465940889554,
+    "cost": 1.6905516532516536,
+    "active_b": 0.1449685534591194,
+    "active_w": 0.6949685534591196
+  },
+  "Fig2": {
+    "first_admissible": 4,
+    "width4_eta01_final": 256,
+    "width4_eta01_hold": 114
+  },
+  "Fig3": {
+    "observations": 10240,
+    "censored": 0,
+    "gap_coarse": 0.6095520416012974,
+    "gap_fine": -0.00901331041749387
+  },
+  "Fig4": {
+    "cells": 16,
+    "min_pct": 87.63020833333334,
+    "max_pct": 91.40625,
+    "uniform_pulse_equal_charge": true
+  },
+  "Fig5": {
+    "cutoff": [
+      88.2527076483079,
+      39.06303112785366
+    ],
+    "histories": 12288,
+    "frequencies": 96,
+    "entry_omega1": 4616,
+    "retained_omega1": 4614,
+    "largest_absolute_error_pp": 5.859375
+  },
+  "Fig6": {
+    "two_stage_final_early_late": [
+      117,
+      108
+    ],
+    "two_stage_hold_early_late": [
+      54,
+      94
+    ],
+    "independent_repeat_early_late": [
+      39,
+      95
+    ],
+    "late_minus_early_pp": 31.25,
+    "paired_se_pp": 5.405550879879
+  }
+}

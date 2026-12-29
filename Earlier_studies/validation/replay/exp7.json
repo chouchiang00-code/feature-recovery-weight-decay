@@ -1,0 +1,26 @@
+{
+  "experiment": 7,
+  "archived": {
+    "master_seed": 20261207,
+    "child_entropies": [
+      20261207,
+      20261207,
+      20261207,
+      20261207,
+      20261207,
+      20261207,
+      20261207,
+      20261207
+    ],
+    "python_version": "3.12.13",
+    "numpy_version": "2.5.5",
+    "elapsed_seconds": 236.13
+  },
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "code_sha256": "260a245ba2efec05ec257c919560d652ce3607773a744614ec60b6287a5835a2",
+  "child": null,
+  "numeric_fields": 401,
+  "roundoff_only": [],
+  "match": "exact"
+}

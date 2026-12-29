@@ -1,0 +1,15 @@
+{
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "numba": "0.68.1",
+  "pandas": "3.0.1",
+  "name": "FigS6",
+  "summary": "Full set of finite-horizon crossing curves and slopes",
+  "width_pt": 448.0,
+  "height_pt": 402,
+  "font": "Arial",
+  "source_files": {
+    "tables/E5_rates.csv": "34c85f07b713337e24d9949a7f0a24bb7bec7c2e255f44da9c495f88893b4752"
+  },
+  "matplotlib": "3.11.2"
+}
