@@ -1,19 +1,21 @@
 {
   "article": "Fig1",
-  "figure": "Why sampling can fail to restore a feature",
+  "figure": "Action-dependent correction and recovery at equal cost",
   "description": "Correction occurs on a pull; decay acts on every update. For the balanced depth-three example the maximum rate makes a factor grow above 0.05667 and shrink just below it. At 0.12 an early pulse retains all 512 histories. At 0.04 none of three schedules retains a history.",
   "source": "figures/final/Threshold.pdf",
-  "width_mm": 130.743,
-  "height_mm": 82.903,
-  "font": "Arial",
-  "min_text_pt": 8.0,
+  "width_mm": 160.867,
+  "height_mm": 94.897,
+  "font": "Arial and STIX",
+  "min_text_pt": 8.5,
   "matplotlib": "3.11.2",
-  "text_elements": 40,
+  "text_elements": 51,
   "spill": [],
   "check_text_pairs": [],
   "inputs_sha256": {
     "paper_v1/data/closed_loop/product_certificates.csv": "af555d0acb7d8dabb6ed42f121c4c09cc59eb33717fbab9170d1cc3a5f809ac9",
-    "paper_v1/data/closed_loop/product_summary.csv": "dca32b8bf5331e080ab4594ff62f51d729cd973f7b700fdcc42d77bb75fec65c"
+    "paper_v1/data/closed_loop/product_summary.csv": "dca32b8bf5331e080ab4594ff62f51d729cd973f7b700fdcc42d77bb75fec65c",
+    "paper_v1/data/closed_loop/product_runs.csv": "c25470ec090915b5aa5aa3f93c1f99ba71b9bd1d2656f8ba89a886e0079b52c0",
+    "paper_v1/data/closed_loop/product_protocol.json": "c82f2a3ec6033d223509167a873abaf8bf7fdb0d54be4662c2f40e0e0d044c0b"
   },
   "value_files": {
     "figures/data/Fig1_growth.csv": {
@@ -24,5 +26,6 @@
       "rows": 6,
       "sha256": "94a4ab295c73eb999644935b53a9b0b7f550daff105f28e03ad3f5c7f540dc74"
     }
-  }
+  },
+  "source_sha256": "6ade7090ddfbfee36c4af56557c0b53ed2f8a0726fb025f40f444c8ffd8026b5"
 }

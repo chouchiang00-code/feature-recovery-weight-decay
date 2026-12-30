@@ -1,73 +1,8 @@
 """Analytic dynamics, observed retention and first-order predictions."""
 from article_style import *
 def threshold():
-    p=Page('Fig1',235,'Why sampling can fail to restore a feature',
-      'Correction occurs on a pull; decay acts on every update. For the balanced depth-three example the maximum rate makes a factor grow above 0.05667 and shrink just below it. At 0.12 an early pulse retains all 512 histories. At 0.04 none of three schedules retains a history.')
-    d=p.csv('product_certificates',MAIN).set_index('case')
-    runs=p.csv('product_summary',MAIN)
-    row=d.loc['d3']; small=d.loc['d3_small']; assert row.d==3 and row.u0==.00625 and row.u1==.1
-    floor=brentq(lambda s:row.u1*s*(1.5-s**3)-row.lam,0,.15)
-    assert abs(floor-row.seed_floor)<1.e-10 and small.seed_floor==row.seed_floor
-    a0,b0=(small.w0**(1./3),row.w0**(1./3))
-    p.heading(1,7,'a','How a decision changes the next update')
-    # Diagram of the actual dependencies, not a simulated action trace.
-    for x,w,txt,clr,ink in [(2,73,'Action scores',LIGHT,C),(98,71,'Choose action',LIGHT,C),
-                            (198,76,'Reward error',ICE,B),(295,74,'Update weights',ICE,B)]:
-        p.rect(x,28,w,21,clr)
-        p.text(x+w/2,38.5,txt,ink,'center',8.25,True)
-    for x,X in [(76,96),(170,196),(275,293)]:arrow(p.o,x,38.5,X,38.5,B if x>100 else M)
-    p.text(237,20,'Only on a risky pull',B,'center',8.2)
-    p.rule(182,26,182,33,B,.63)
-    p.rule(182,25,290,25,B,.63)
-    p.rule(290,25,290,33,B,.63)
-    p.rule(332,49,332,70,M,.84);p.rule(332,70,38,70,M,.84)
-    arrow(p.o,38,70,38,50,M,.84)
-    p.text(88,60,'Next round',M,'center')
-    p.text(223,60,'Weight decay on every round',R,'center',8.2,True)
-    arrow(p.o,282,59,306,49.5,R,1,7)
-    p.heading(1,88,'b','Growth while blind')
-    p.heading(195,88,'c','Recovery at equal cost')
-    p.key(4,103,'Maximum',B,None,'-',15)
-    p.key(83,103,'Baseline',R,None,DASH,15)
-    a=p.ax(36,115,139,90)
-    a.set(xlim=(0,.15),ylim=(-.0096,.0158),xticks=[0,.04,.08,.12,.15],
-          xticklabels=['0','.04','.08','.12','.15'],yticks=[-.008,0,.008],yticklabels=['−.008','0','.008'],xlabel='Common factor size',ylabel='Relative growth rate')
-    a.axvspan(0,floor,fc=SAND,lw=0,zorder=-1);zero(a);a.axvline(floor,color=M,lw=.78,ls=DOT)
-    x=np.unique(np.r_[np.linspace(0,.15,501),floor,a0,b0])
-    rates={'factor':x}
-    for k,u,c,l in [('maximum',row.u1,B,'-'),('baseline',row.u0,R,DASH)]:
-        y=u*x*(1.5-x**3)-row.lam;rates[k]=y;curve(a,x,y,c,l,1.6)
-    point(a,floor,0,C,'D',5.6)
-    for u in [a0,b0]:point(a,u,row.u1*u*(1.5-u**3)-row.lam,B,'o',5.3,True)
-    note(a,.004,.0128,'Threshold',M)
-    note(a,.004,.0094,f'{floor:.5f}',C,bold=True)
-    arrow(a,.036,.0076,floor-.0015,.001,M,.7,6)
-    p.datafile('growth',rates)
-    p.text(196,104,'Schedule',M,fs=8.1)
-    for x,v in [(290,b0),(343,a0)]:p.text(x,104,f'Start {v:.2f}',M,'center',8.1)
-    p.rule(195,113,369,113,M,.65)
-    take=[]
-    for i,k in enumerate(['early','late','uniform']):
-        y=130+i*30; col,m,ls=STYLE[k]
-        p.text(196,y,['Early','Late','Uniform'][i],C,fs=8.15)
-        xx=231
-        p.rule(xx,y+7,xx+29,y+7,M,.6);p.rule(xx,y+7,xx,y-7,M,.6)
-        for j in range(2):
-            high=i==j
-            ht=7 if i==2 else 14 if high else 0
-            X=xx+j*14.5
-            if ht:p.rect(X,y+7-ht,14.5,ht,mix(col,.19))
-            p.rule(X,y+7-ht,X+14.5,y+7-ht,col,1.35)
-        if i<2:p.rule(xx+14.5,y-7,xx+14.5,y+7,col,1.15)
-        for j,(case,x) in enumerate([('d3',290),('d3_small',343)]):
-            t=runs[(runs.case==case)&(runs.arm==k)].iloc[0]
-            assert t.n==512 and abs(t.cost-819.09375)<1e-6
-            p.text(x,y,f'{int(t.hold_n)}/{int(t.n)}',B if t.hold_n else C,'center',8.8,t.hold_n>0)
-            take.append(dict(case=case,start=d.loc[case].w0**(1/3),schedule=k,steps=int(t.window),cost=.01*t.cost,retained=int(t.hold_n),trials=int(t.n),wilson_low=t.hold_lo,wilson_high=t.hold_hi))
-        if i<2:p.rule(195,y+15,369,y+15,GRID,.56)
-    p.rule(195,206,369,206,M,.65)
-    p.text(282,218,'Histories retaining both decisions',M,'center',8.2)
-    p.datafile('retention',take);p.save()
+    from draw_flow import draw_plate
+    draw_plate(1)
 
 def geometry():
     p=Page('Fig2',319,'Contact, withdrawal and the price of waiting',

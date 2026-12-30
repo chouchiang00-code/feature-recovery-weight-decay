@@ -6,3 +6,5 @@ matplotlib==3.11.2
 pandas==3.0.1
 Pillow==13.0.0
 xlrd==2.0.2
+# Earlier PDF masters (excluding the three revised drawings)
+fonttools==4.67.0

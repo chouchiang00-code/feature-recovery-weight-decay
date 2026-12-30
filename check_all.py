@@ -2,6 +2,42 @@
 from pathlib import Path
 import re,sys,hashlib,json,os,subprocess
 here=Path(__file__).resolve().parent
+VERSION='1.1.0'
+RELEASE_URL='https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v'+VERSION
+
+def validate_figures(mapping):
+    """Bind the paper masters, public downloads, generator inputs and figure map."""
+    import csv
+    def digest(f):
+        return hashlib.sha256(f.read_bytes()).hexdigest()
+    with (here/'FIGURES.csv').open(encoding='utf-8',newline='') as f:
+        rows=list(csv.DictReader(f))
+    assert len(rows)==16 and set(mapping)=={r['figure'] for r in rows}
+    for r in rows:
+        master=mapping[r['figure']]
+        assert master==here/r['vector_master']
+        assert digest(master)==r['sha256'],r['figure']
+        assert (here/r['provenance']).is_file()
+    folder=here/'Figures'
+    src=folder/'source'
+    versions=json.loads((src/'revision.json').read_text(encoding='utf-8'))
+    inputs=json.loads((src/'data/inputs.json').read_text(encoding='utf-8'))
+    assert versions['release']==inputs['version']=='v'+VERSION and inputs['replay']
+    assert versions['version_url']==RELEASE_URL
+    for path,expected in inputs['sha256'].items():
+        assert digest(here/path)==expected,path
+    assert set(versions['article_figures'])=={'Fig1','Fig3','Fig8'}
+    for key,v in versions['article_figures'].items():
+        assert mapping[key]==here/v['master']
+        assert mapping[key].read_bytes()==(folder/(key+'.pdf')).read_bytes()
+        for ext in ('pdf','svg','png'):
+            assert digest(folder/(key+'.'+ext))==v['sha256'][ext],(key,ext)
+        assert all((src/p).is_file() for p in v['code'])
+    for origin,copy in [('Fig3.svg','PulseFlow.svg'),('source/pulse.tex','PulseFlow.tex'),('source/pulse_data.tex','pulse_data.tex')]:
+        assert digest(folder/origin)==digest(here/'Earlier_studies/figures/flow'/copy)
+    assert digest(folder/'Fig8.png')==digest(here/'Experiments/artwork/Fig8.png')
+    print('Matched the 16-entry index, 9 revised exports and',len(inputs['sha256']),'recorded inputs.')
+
 def validate_guide(src):
     """Audit the editorial tables separately from empirical values."""
     def body(key):
@@ -62,6 +98,7 @@ def validate(source):
             assert hashlib.sha256((extra/csv).read_bytes()).hexdigest()==digest
         mapping[f.stem]=f.with_suffix('.pdf')
     assert len(mapping)==16
+    validate_figures(mapping)
     assert set(mapping)==set(re.findall(r'\\includegraphics[^\n]+?\{(FigS?\d+)\.pdf\}',text))
     for n,p in mapping.items():
         assert (source/'figures'/(n+'.pdf')).read_bytes()==p.read_bytes(),n

@@ -1,3 +1,4 @@
+# Historical v1.0.0 layout only. For the current drawing use Figures/source/pulse.py.
 """Measure actual label boxes in a temporary XeLaTeX build and test the geometry.
 No labels, markers or boxes are added to the published artwork.
 """

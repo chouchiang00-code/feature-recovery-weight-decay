@@ -16,7 +16,7 @@ def main():
     ap.add_argument('--output', type=Path, help='New directory, required for a full rerun')
     ap.add_argument('--check', action='store_true', help='Only audit the archived outcomes')
     ap.add_argument('--threads', type=int, default=8, help='Maximum Numba workers')
-    ap.add_argument('--strict', action='store_true', help='Fail for any byte difference from the archive')
+    ap.add_argument('--strict', action='store_true', help='Require exact matches for all 41 numerical records and table files')
     args = ap.parse_args()
     if args.threads < 1:
         ap.error('--threads must be positive')
@@ -42,6 +42,11 @@ def main():
     for f in BASE.iterdir():
         if f.is_file() and f.suffix in {'.py','.md','.txt'}:
             shutil.copy2(f, dst / f.name)
+    # Carry the current plotter into the fresh run, with no cached observations.
+    plots=BASE.parent/'Figures'/'source' if not (BASE/'figure8').is_dir() else BASE/'figure8'
+    (dst/'figure8').mkdir()
+    for name in ('layout.py','networks.py'):
+        shutil.copy2(plots/name,dst/'figure8'/name)
     env['NUMBA_CACHE_DIR'] = str(dst / '.numba')
     for task in STAGES:
         print('Running',task,flush=True)

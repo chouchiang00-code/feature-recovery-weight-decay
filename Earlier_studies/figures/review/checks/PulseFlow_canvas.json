@@ -1,19 +1,20 @@
 {
   "article": "Fig3",
   "figure": "Choosing a pulse for a target retention probability",
-  "description": "Two equal factors. The 90 percent target requires 2,027 updates at the cap. Both decisions remained correct for 684 of 768 paired runs at all 501 assessed states.",
+  "description": "Two checks for pulse calibration, a normal quantile and the observed rates. At a 90% target the pulse takes 2,027 updates. 684 of 768 runs pass all 501 checks.",
   "source": "figures/final/PulseFlow.pdf",
-  "source_sha256": "832abb0d0f658b1f031ae9ba8941fd115d2d31751536969270b3fbe250b49583",
+  "source_sha256": "c5fce0246cd899f2d3133c54c56b5fc195ccebf9875aa19ed5a8c43fff6764f2",
   "font": "Arial and Latin Modern",
   "renderer": "XeLaTeX and TikZ",
   "inputs_sha256": {
     "paper_v1/data/closed_loop/frontier_protocol.json": "2aea11a5a92472ee211420b10da94a26c90b112b5cb9646459e6334e02d832ba",
     "paper_v1/data/closed_loop/frontier_runs.csv": "b2673d222fe2c16f05ee458ab7e2138a90ff1c928a295f5eca00150d3014d6f1",
     "paper_v1/data/closed_loop/frontier_summary.csv": "1291aeca8a4d1a9f7e6618fbaa121107e092c28b90ce7d5bf565280c3c853c3d",
-    "figures/flow/PulseFlow.tex": "c224060837a8e06e5fd59d73d4ea94a7db3a451720cfef64837f75f520bbcd31",
-    "figures/flow/PulseFlow.boxes.json": "3c3ab82c0c5efd0a583d653bb7aa69e0dfbe7287fe13ebe8a008a932c4a528f4",
-    "figures/flow/PulseFlow.svg": "ddf19fe5259951dc05c300bf479dc0d4e1c7911528f6ac2d08e28685ac6f155d",
-    "figures/flow/pulse_values.csv": "e4e458281d7cc2fdd5eb4d293f0262066ea2e3c97fcc89088de4859506a405f7"
+    "figures/flow/PulseFlow.tex": "5e1add72653b3c2f8fe7aa1636f70ebd3a68e7df03a4c1c9053813a7fb6ad5ee",
+    "figures/flow/PulseFlow.boxes.json": "dbc1f91d9c81cf01feb92fe1a9e24d5996e6aaf8ae9866a2c0fbb53d9765c1dd",
+    "figures/flow/PulseFlow.svg": "404a36376157d54909b22c10bab733076994ede6ee18492254774ed6e3fe3b1c",
+    "figures/flow/pulse_values.csv": "e4e458281d7cc2fdd5eb4d293f0262066ea2e3c97fcc89088de4859506a405f7",
+    "figures/flow/pulse_data.tex": "be53115b53592b79c09896ccb12702fc22c0a56e8ea36e713991a76840f6abeb"
   },
   "value_files": {
     "figures/data/Fig3_pulse.csv": {
@@ -21,10 +22,11 @@
       "sha256": "e4e458281d7cc2fdd5eb4d293f0262066ea2e3c97fcc89088de4859506a405f7"
     }
   },
-  "text_elements": 57,
-  "min_text_pt": 8.0,
-  "width_mm": 130.743,
-  "height_mm": 105.128,
+  "text_elements": 151,
+  "min_text_pt": 8.55,
+  "width_mm": 160.863,
+  "height_mm": 108.303,
   "spill": [],
-  "check_text_pairs": []
+  "check_text_pairs": [],
+  "text_measurement": "Word boxes in PDF points. Nominal minimum label size excludes mathematical subscripts."
 }

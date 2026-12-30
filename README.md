@@ -1,9 +1,14 @@
 # Feature recovery under weight decay
 
-**When Can Exploration Restore a Feature Suppressed by Weight Decay?**  
-Qiang Qiu, [release v1.0.0](https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.0.0)
+**When Can Exploration Restore a Feature Suppressed by Weight Decay?**
+
+Qiang Qiu, [release v1.1.0](https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.1.0)
 
 The experiments ask when a temporary increase in exploration can restore a predictive feature after weight decay has weakened it. The programs compare schedules under a common cost, test what happens when rewards must be estimated and examine whether the predictions transfer to dense networks and recorded ratings.
+
+## Revised figures
+
+[View the drawings and reproduction commands](Figures/README.md) for Figs. [1](Figures/Fig1.pdf), [3](Figures/Fig3.pdf) and [8](Figures/Fig8.pdf). The release includes vector PDF and SVG files, 600 dpi PNGs, the Python and TikZ sources and a numerical audit. All run-level data, summary tables and the other 13 figure PDFs are unchanged from [v1.0.0](https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.0.0). The earlier release remains available for comparison.
 
 ## Start with a result
 
@@ -15,7 +20,7 @@ The experiments ask when a temporary increase in exploration can restore a predi
 | Does it matter which updates apply decay? | [Decay schedules](Experiments/tables/E4_rates.csv) | Table 4 and Fig. S7 |
 | Can reducing decay outperform a pulse on recorded ratings? | [Jester summaries](Earlier_studies/field/results/jester_summary.csv) and [input reconstruction](Earlier_studies/field/README.md) | Fig. 9 and Table 7 |
 
-Download the [release ZIP](https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/download/v1.0.0/Research_archive_v1.0.0.zip) or clone this repository. Use [RECORDS.csv](RECORDS.csv) to identify variables and array dimensions, [FIGURES.csv](FIGURES.csv) for the figure map, and [DATA_SOURCES.md](DATA_SOURCES.md) for provenance and data access. The archive contains experimental results and code. The article and its supplementary manuscript are distributed separately.
+Download the [release ZIP](https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/download/v1.1.0/Research_archive_v1.1.0.zip) or clone this repository. Use [RECORDS.csv](RECORDS.csv) to identify variables and array dimensions, [FIGURES.csv](FIGURES.csv) for the figure map, and [DATA_SOURCES.md](DATA_SOURCES.md) for provenance and data access. The archive contains experimental results and code. The article and its supplementary manuscript are distributed separately.
 
 ## Contents
 
@@ -26,7 +31,7 @@ Download the [release ZIP](https://github.com/chouchiang00-code/feature-recovery
 
 ## Verify before regenerating
 
-From the extracted archive root, use Python 3.12 with assertions enabled. Install the packages listed in `Experiments/requirements.txt` in an isolated environment. Rebuilding the external Jester input from the downloaded XLS files additionally requires `xlrd==2.0.2`.
+From the extracted archive root, use Python 3.12 with assertions enabled. Use `Experiments/requirements.txt` for the five studies or `Figures/requirements.txt` for the studies and PDF checks. Install them in an isolated environment. Complete reruns use Poppler for the new Fig. 8 preview. The [figure guide](Figures/README.md) includes rendering dependencies and separate version pins for the earlier graphics. Rebuilding the external Jester input from the downloaded XLS files additionally requires `xlrd==2.0.2`.
 
 ```text
 python -B verify_archive.py
@@ -42,7 +47,7 @@ The checks above are independent of the manuscript. If you also have the two sou
 python -B -X utf8 verify_paper.py ../Manuscript_LaTeX.zip ../Supplementary_LaTeX.zip
 ```
 
-This optional check compares 23 numerical tables with their source records or generated rows, checks the two reading aids against the section structure and matches all 16 figures to the archived masters. To regenerate the five new studies in a fresh location run
+This optional check compares 23 numerical tables with their source records or generated rows, checks the two reading aids against the section structure and matches all 16 figures to the archived masters and checks the versioned citation in both source packages. To regenerate the five new studies in a fresh location run
 
 ```text
 python -B -X utf8 Experiments/run_all.py --output ../new_results --threads 8 --strict
@@ -72,4 +77,4 @@ Appendices A–E and I contain the theoretical arguments. Appendices F–H docum
 
 Use [CITATION.cff](CITATION.cff) for the software citation. The original code is available under the [MIT License](LICENSE). Qiang Qiu's original experimental results are available under [CC BY 4.0](LICENSE-DATA.md). Third-party data and package licenses are separate. The original Jester matrices and digit dataset are excluded.
 
-The manuscript numbers Fig. 7a as the alarm diagram. The earlier plotting pipeline calls this diagram Fig. 5a. The [figure index](FIGURES.csv) uses the current numbers and points to the original files without renaming or recomputing them.
+The manuscript numbers Fig. 7a as the alarm diagram. The earlier plotting pipeline calls this diagram Fig. 5a. The [figure index](FIGURES.csv) uses the current numbers and points to the matching masters, including the revised drawings at the original paths.

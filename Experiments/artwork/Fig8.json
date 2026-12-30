@@ -1,16 +1,12 @@
 {
-  "python": "3.12.13",
-  "numpy": "2.3.5",
-  "numba": "0.68.1",
-  "pandas": "3.0.1",
   "name": "Fig8",
-  "summary": "Exploration schedules in fully connected networks on the digit task",
-  "width_pt": 448.0,
-  "height_pt": 358,
+  "summary": "Mean fractions of checks passed and paired early-minus-uniform contrasts",
+  "width_pt": 456,
+  "height_pt": 351,
   "font": "Arial",
+  "matplotlib": "3.11.2",
   "source_files": {
     "tables/E2_pooled.csv": "7bcf4a8cfd103e294943944d7bc0aa0c81aa1e8d000c9c5fca797c26860ab963",
     "tables/E2_contrasts.csv": "6618b85cb852a3cc7f6845c707c086b6fffcb9e5eb092e19d035ce5bf5a5bcc3"
-  },
-  "matplotlib": "3.11.2"
+  }
 }

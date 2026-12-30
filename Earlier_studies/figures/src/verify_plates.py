@@ -34,7 +34,11 @@ def layout():
             assert hashlib.sha256((root/n).read_bytes()).hexdigest()==value,n
             sources.add(n)
         labels.add(info['article'])
-        assert abs(info['width_mm']-130.74)<.1
+        width=160.87 if info['article'] in ('Fig1','Fig3') else 130.74
+        assert abs(info['width_mm']-width)<.1
+        if info['article'] in ('Fig1','Fig3'):
+            assert hashlib.sha256((root/info['source']).read_bytes()).hexdigest()==info['source_sha256']
+            assert (root/info['source']).read_bytes()==(root.parent/'Figures'/(info['article']+'.pdf')).read_bytes()
         assert (root/info['source']).read_bytes().startswith(b'%PDF')
         for n,d in info['value_files'].items():
             f=root/n

@@ -1,3 +1,4 @@
+# Historical v1.0.0 layout only. For the current drawing use Figures/source/pulse.py.
 """Export the flowchart as labelled SVG layers and native Draw objects.
 The press master is PulseFlow.pdf produced by typeset.py. No raster import."""
 from layout_flow import *

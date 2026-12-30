@@ -1,0 +1,123 @@
+% Figure 3. Run pulse.py to populate pulse_data.tex and compile with XeLaTeX.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{lmodern,amsmath,amssymb,fontspec}
+\usetikzlibrary{arrows.meta,patterns}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{Liberation Sans}}
+\definecolor{ink}{HTML}{12283B}
+\definecolor{muted}{HTML}{435C6E}
+\definecolor{edge}{HTML}{7E93A1}
+\definecolor{pale}{HTML}{CEDAE1}
+\definecolor{neutral}{HTML}{EFF4F7}
+\definecolor{blue}{HTML}{116598}
+\definecolor{dark}{HTML}{104C73}
+\definecolor{sky}{HTML}{E5F2F9}
+\definecolor{mist}{HTML}{C7E1F0}
+\definecolor{rust}{HTML}{A64321}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{hatch}{HTML}{408576}
+\definecolor{ivory}{HTML}{E8F3F0}
+\definecolor{bar}{HTML}{D6E0E7}
+\newcommand{\fontof}[1]{\sffamily\fontsize{#1bp}{11bp}\selectfont}
+\newcommand{\lab}[6]{\node[anchor=#1,text=#2,font={\fontof{#3}}] at (#4,#5) {#6};}
+\newcommand{\hd}[4]{\lab{west}{ink}{12.45}{#1}{#2}{\bfseries #3}%
+    \lab{west}{ink}{10.55}{#1+15}{#2}{\bfseries #4}}
+\newcommand{\followup}[4]{
+\fill[ivory] (#1,#2) rectangle (#3,#4);
+\begin{scope}
+  \clip (#1,#2) rectangle (#3,#4);
+  \foreach \u in {-18,-14,...,48} {
+    \draw[hatch,line width=.67bp] ({#1+\u},#4) -- ({#1+\u+(#4-#2)},#2);
+  }
+\end{scope}
+\draw[teal,line width=.78bp] (#1,#2)--(#1,#4) (#3,#2)--(#3,#4);}
+\input{pulse_data.tex}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=-1bp,outer sep=0pt,inner sep=0pt,line cap=butt,line join=round,
+    flow/.style={line width=.94bp,-{Stealth[length=4.7bp,width=4.7bp]}},
+    thinrule/.style={line width=.68bp}]
+\path[use as bounding box] (0,0) rectangle (456,307);
+\draw[pale,thinrule] (225,3)--(225,173);
+\draw[pale,thinrule] (1.5,182)--(454.5,182);
+
+% A. A single forward route. The two exceptions have different meanings.
+\hd{2}{9}{a}{When does calibration apply?}
+\lab{west}{muted}{9.05}{2}{28}{Known model, condition (12) and $\sigma>0$}
+\fill[neutral] (2,40) rectangle (112,64);
+\lab{center}{ink}{9.05}{57}{52}{Track $\widehat X$ and $P$ at the cap}
+\draw[flow,blue] (57,64) -- (57,75);
+\draw[edge,thinrule] (2,76) rectangle (112,103);
+\lab{center}{ink}{9.15}{57}{83.5}{\bfseries Finite contact?}
+\lab{center}{muted}{9.65}{57}{96}{$\widehat q(t_*)=0$}
+\draw[flow,rust] (112,89.5) -- (139,89.5);
+\lab{center}{rust}{8.55}{125.5}{82.7}{\bfseries No}
+\lab{west}{rust}{8.96}{143}{78.2}{No deterministic}
+\lab{west}{rust}{8.96}{143}{89.5}{schedule can}
+\lab{west}{rust}{8.96}{143}{100.8}{reach $q=0$}
+\draw[flow,blue] (57,103) -- (57,116);
+\lab{west}{blue}{8.55}{62}{109.7}{\bfseries Yes}
+\draw[edge,thinrule] (2,117) rectangle (112,144);
+\lab{center}{ink}{9.15}{57}{124.6}{\bfseries Crossing conditions?}
+\lab{center}{muted}{9.4}{57}{136.8}{$\gamma>0$, $t_*<T$ and (14)}
+\draw[flow,rust] (112,130.5) -- (139,130.5);
+\lab{center}{rust}{8.55}{125.5}{123.7}{\bfseries No}
+\lab{west}{rust}{8.96}{143}{124.7}{Theorem 7 gives}
+\lab{west}{rust}{8.96}{143}{136.7}{no guarantee}
+\draw[flow,blue] (57,144) -- (57,157);
+\lab{west}{blue}{8.55}{62}{150.6}{\bfseries Yes}
+\fill[sky] (2,158) rectangle (112,175);
+\lab{center}{dark}{9.2}{57}{166.5}{\bfseries Use $s_\tau$ from (27)}
+\draw[flow,blue] (112,166.5) -- (139,166.5);
+\lab{west}{dark}{8.9}{143}{161.3}{Check the horizon}
+\lab{west}{dark}{9.05}{143}{172.2}{$0\le n_p\le N$}
+
+% B. The area is the analytic normal approximation, not a fitted histogram.
+\hd{236}{9}{b}{Pulse length for a 90\% target}
+\lab{west}{muted}{9.05}{236}{28}{Normal approximation to the entry time}
+\lab{center}{muted}{9.05}{345}{43}{$\eta=\stepSize\qquad s_\tau\approx\timeScale$}
+\fill[neutral] (237,102)--\fullcurve--(453,102)--cycle;
+\fill[mist] (237,102)--\targetcurve--(\qX,102)--cycle;
+\draw[blue,line width=1.35bp] \fullcurve;
+\draw[muted,line width=.75bp] (237,102)--(453,102);
+\draw[muted,line width=.75bp,dash pattern=on 2.1bp off 1.8bp] (345,54)--(345,105);
+\draw[blue,line width=1.05bp] (\qX,54)--(\qX,105);
+\lab{center}{dark}{10.2}{321.8}{88.25}{\bfseries 90\%}
+\lab{east}{ink}{8.94}{348}{113}{$t_*\approx\contact$}
+\lab{west}{blue}{8.94}{379}{113}{$\widetilde t_{0.9}\approx\adjusted$}
+\lab{center}{ink}{10.15}{345}{131}{$\widetilde t_{0.9}=t_*+\sqrt{\eta}\,s_\tau\Phi^{-1}(0.9)$}
+\lab{center}{muted}{9.42}{345}{145}{$\approx\contact+\shift=\adjusted$}
+\fill[sky] (236,155) rectangle (454,175);
+\lab{center}{dark}{10.0}{345}{165}{$n_{0.9}=\lfloor\widetilde t_{0.9}/\eta\rfloor=$ \textbf{\pulseN\ updates at the cap}}
+
+% C. Each row is a schedule in update units, followed by its actual count.
+\hd{2}{195}{c}{Prescribed pulses and observed retention}
+\lab{east}{muted}{9.1}{454}{195}{\pairedN\ paired histories}
+\fill[blue] (3,206) rectangle (17,213.4);
+\lab{west}{ink}{8.9}{22}{210}{Maximum rate}
+\fill[bar] (103,206) rectangle (117,213.4);
+\lab{west}{ink}{8.9}{122}{210}{Baseline}
+\followup{178}{206}{192}{213.4}
+\lab{west}{ink}{8.9}{197}{210}{Follow-up at baseline}
+\lab{east}{muted}{8.9}{454}{210}{Deadline at update \deadline}
+\lab{center}{muted}{8.95}{21}{227}{\bfseries Target}
+\lab{center}{muted}{8.95}{182}{227}{\bfseries Updates since pulse onset}
+\lab{center}{muted}{8.95}{359}{227}{\bfseries Retained}
+\lab{center}{muted}{8.95}{427.5}{227}{\bfseries Observed}
+\draw[edge,thinrule] (2,234) -- (454,234);
+\foreach \target/\length/\endpoint/\counted/\rate/\cy in \scheduleRows {
+  \lab{center}{ink}{9.45}{21}{\cy}{\bfseries\target\%}
+  \pgfmathsetmacro{\aY}{\cy-6.35}
+  \pgfmathsetmacro{\bY}{\cy+6.35}
+  \fill[blue] (48,\aY) rectangle (\endpoint,\bY);
+  \fill[bar] (\endpoint,\aY) rectangle (\deadX,\bY);
+  \followup{\deadX}{\aY}{316}{\bY}
+  \lab{east}{white}{9.0}{\endpoint-6}{\cy}{\bfseries\length}
+  \lab{center}{ink}{9.2}{359}{\cy}{\counted\ / \pairedN}
+  \lab{east}{dark}{9.65}{450}{\cy}{\bfseries\rate\%}
+}
+\draw[muted,thinrule] (48,289) -- (316,289);
+\foreach \a/\v in \ticks {
+  \draw[muted,thinrule] (\a,289)--(\a,292);
+  \lab{center}{ink}{8.8}{\a}{300}{\v}
+}
+\end{tikzpicture}
+\end{document}

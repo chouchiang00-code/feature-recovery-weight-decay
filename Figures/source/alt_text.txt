@@ -1,0 +1,8 @@
+Figure 1 (main manuscript, p. 2)
+A two-branch feedback loop sits beside a threshold plot and counts for three schedules. At a factor size of 0.12 only the early pulse retained both decisions in all 512 histories. At 0.04 no schedule retained them.
+
+Figure 3 (main manuscript, p. 13)
+A decision tree and an analytic normal density show how the 90% target gives 2,027 pulse steps. Bars indicate the cap, baseline and 500 follow-up steps. For targets of 10%, 50% and 90%, the empirical retention rates were 9.38%, 49.74% and 89.06%.
+
+Figure 8 (main manuscript, p. 25)
+The two blocks compare five schedules after 5,000 and 15,000 pre-change updates. Each row aligns its five means with a paired early-minus-uniform difference and a 95% bootstrap interval. The early pulse gained 59.70 points for two ReLU layers after 5,000 updates. Three rows after 15,000 updates have exact paired ties.

@@ -7,6 +7,8 @@ The experiments here ask how the timing and amount of exploration affect recover
 
 ## Run the studies
 
+Keep the complete v1.1.0 archive together. `run_all.py` copies the two Fig. 8 plotting modules from [Figures/source](../Figures/source/) into a fresh run. The study renderer reads the newly generated `E2_pooled.csv` and `E2_contrasts.csv`. It requires Poppler (`pdftoppm`) for the PNG preview. See the [figure guide](../Figures/README.md) for fonts, versions and the independent comparison of all 56 files, including artwork.
+
 Use Python 3.12 on a 64-bit machine, install `requirements.txt` in a new virtual environment, then run these commands from this directory. Do not disable assertions. The tested environment was CPython 3.12.13 on Windows x64. No GPU or external account is used. After installation, the five studies run offline. Scikit-learn supplies the digit inputs.
 
 ```text

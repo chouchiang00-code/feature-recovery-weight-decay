@@ -1,0 +1,53 @@
+{
+  "release": "v1.1.0",
+  "previous": "v1.0.0",
+  "previous_commit": "ca021d394ed641a5d69cc590a37bb09722dad0bf",
+  "version_url": "https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.1.0",
+  "previous_url": "https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.0.0",
+  "article_figures": {
+    "Fig1": {
+      "master": "Earlier_studies/figures/final/Threshold.pdf",
+      "previous_pdf_sha256": "8a63baf1fa967b140c7ff10cff5c94da151c40afaec02e2dc750feeb5fc14732",
+      "sha256": {
+        "pdf": "6ade7090ddfbfee36c4af56557c0b53ed2f8a0726fb025f40f444c8ffd8026b5",
+        "png": "ff6ac7954f996acd5d61e67b385980977e72df8f89de93f190f643370b00e516",
+        "svg": "83c38341fa6a4d16a9881944f15901300e11bdf11b838ce85bfde3f1c6e4fdeb"
+      },
+      "code": [
+        "mechanism.py",
+        "layout.py",
+        "redraw.py"
+      ]
+    },
+    "Fig3": {
+      "master": "Earlier_studies/figures/final/PulseFlow.pdf",
+      "previous_pdf_sha256": "832abb0d0f658b1f031ae9ba8941fd115d2d31751536969270b3fbe250b49583",
+      "sha256": {
+        "pdf": "c5fce0246cd899f2d3133c54c56b5fc195ccebf9875aa19ed5a8c43fff6764f2",
+        "png": "7ca951f9469db5185d6740a329bcf898db9a3e3f58e8ee7764b7d5bb8514d161",
+        "svg": "404a36376157d54909b22c10bab733076994ede6ee18492254774ed6e3fe3b1c"
+      },
+      "code": [
+        "pulse.py",
+        "pulse.tex",
+        "pulse_data.tex",
+        "layout.py",
+        "redraw.py"
+      ]
+    },
+    "Fig8": {
+      "master": "Experiments/artwork/Fig8.pdf",
+      "previous_pdf_sha256": "6c5613169972ef9386b27dbf31297cb6017997e433f30e2e2704f08c481957fb",
+      "sha256": {
+        "pdf": "b0540f043130f00faa9bc4673e2cb14a8275903f216bd7e641e20586ffcdca28",
+        "png": "3354859aa9bd95699391a4e8aa9577b33a2fdf1f1f99785df633917ee25211cd",
+        "svg": "0dfe7b6e9284027aab7607e563bc7601107ea2e7e54e1e731f3d65c27901eeff"
+      },
+      "code": [
+        "networks.py",
+        "layout.py",
+        "redraw.py"
+      ]
+    }
+  }
+}

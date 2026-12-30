@@ -1,0 +1,28 @@
+Independent covariance ODE and analytic contact passed
+gamma, contact time, timing scale, slope at contact 0.08872275308264355 18.032550968017627 17.534312096569042 0.5840953203540814
+baseline contraction margin, post-pulse margin 0.0006249999999999988 0.0005585937499999992
+Pass counts [(0.1, 1578, 72, 9.375), (0.5, 1803, 382, 49.739583333333336), (0.9, 2027, 684, 89.0625)]
+Fig. 1   threshold 0.0566735442   504 rows, 503 distinct abscissae   6 x 512 schedule-histories
+Fig. 3   calibrated pulse lengths and matched retention totals [(1578, 72), (1803, 382), (2027, 684)]
+Fig. 8   783,360 checks   60 means   12 contrasts   3 cells with 256 exact paired ties
+Replayed the covariance ODE and 4,000 stratified bootstrap resamples. Timing table and four E2 tables are byte-identical.
+
+Fig1 160.87 mm 51 text objects. 0 warnings []
+Fig8 160.87 mm 136 text objects. 0 warnings []
+Fig3  three targets   XeLaTeX, text and vector paths
+Fig1.pdf byte match
+Fig1.svg byte match
+Fig1.png byte match
+Fig3.pdf byte match
+Fig3.svg byte match
+Fig3.png byte match
+Fig8.pdf byte match
+Fig8.svg byte match
+Fig8.png byte match
+Fig. 1: 503 unique vertices on each curve, two marked starts, threshold, all six retention counts.
+Fig. 3: normal curve, 0.90 quantile, decision-tree gutter, three bar lengths, pulse counts, retention rates.
+Fig. 8: 60 cell labels and ordered fills, 12 aligned point estimates with intervals, three sets of paired ties.
+
+Matched 41 data/table files and 15 artwork files from the five studies.
+Matched all nine drawings and both TeX inputs.
+Matched the 9 main and 7 supplementary PDF files to their index and archived masters.

@@ -1,6 +1,6 @@
 path,bytes,sha256,data_rows,columns_or_array_schema
-Earlier_studies/README.md,20827,5b5f6ced1d2cfa36369894231dbb547a711af714d5fe4f34aa7d7db2f7d8e6d2,,
-Earlier_studies/SHA256SUMS.txt,37454,2d828efaa677a197c24a4f5bdd385544ac8d2143ec8647946088506f6f304219,,
+Earlier_studies/README.md,21105,1be5357a0b895529cc8a278ff50f014e29a4e00028751ebdfddb24db69aa9c72,,
+Earlier_studies/SHA256SUMS.txt,37548,d9ea36f40ae0fdbcce6501166a649188c3fcd9b3e200ace81ea8247e13469426,,
 Earlier_studies/check_tables.py,6363,b4867c7abb620857c819b6b608ed7a7393021b55722fa26cd4aea2b8bcc2fcbb,,
 Earlier_studies/checks/adaptive_crossing.py,5664,0a0f52e0ef722e6bdea3327be8eda8cdc13c8edbc065e5cc2b31dafbf2b92151,,
 Earlier_studies/checks/aggregate_audit.py,6348,a254b02319bd06727cb320c97b4e90c24ef85be320dcb9a72e085e8ec3210588,,
@@ -220,29 +220,30 @@ Earlier_studies/figures/final/Fig3.pdf,273028,a10692d4e85605d928d53152b33c269ef2
 Earlier_studies/figures/final/Fig4.pdf,61721,88feb24f4a8101e519b9b7c027d248e7aa4bb4e6810c06049e08ec194478caf1,,
 Earlier_studies/figures/final/Fig5.pdf,106795,28721398c658b9146ae25faff7db0863e562f4a97ba747c1163a45c7bf15473a,,
 Earlier_studies/figures/final/Fig6.pdf,66891,c074e69e3068d676643dcb3d5888fd46f896712e8556bd73080db01bfaa57319,,
-Earlier_studies/figures/final/PulseFlow.pdf,65835,832abb0d0f658b1f031ae9ba8941fd115d2d31751536969270b3fbe250b49583,,
-Earlier_studies/figures/final/Threshold.pdf,61653,8a63baf1fa967b140c7ff10cff5c94da151c40afaec02e2dc750feeb5fc14732,,
-Earlier_studies/figures/flow/PulseFlow.boxes.json,7309,3c3ab82c0c5efd0a583d653bb7aa69e0dfbe7287fe13ebe8a008a932c4a528f4,,source_sha256 | master_sha256 | width | height | unit | boxes
-Earlier_studies/figures/flow/PulseFlow.svg,25134,ddf19fe5259951dc05c300bf479dc0d4e1c7911528f6ac2d08e28685ac6f155d,,
-Earlier_studies/figures/flow/PulseFlow.tex,17160,c224060837a8e06e5fd59d73d4ea94a7db3a451720cfef64837f75f520bbcd31,,
+Earlier_studies/figures/final/PulseFlow.pdf,70934,c5fce0246cd899f2d3133c54c56b5fc195ccebf9875aa19ed5a8c43fff6764f2,,
+Earlier_studies/figures/final/Threshold.pdf,76930,6ade7090ddfbfee36c4af56557c0b53ed2f8a0726fb025f40f444c8ffd8026b5,,
+Earlier_studies/figures/flow/PulseFlow.boxes.json,19025,dbc1f91d9c81cf01feb92fe1a9e24d5996e6aaf8ae9866a2c0fbb53d9765c1dd,,source_sha256 | data_sha256 | master_sha256 | word_boxes | width_mm | height_mm
+Earlier_studies/figures/flow/PulseFlow.svg,402322,404a36376157d54909b22c10bab733076994ede6ee18492254774ed6e3fe3b1c,,
+Earlier_studies/figures/flow/PulseFlow.tex,5895,5e1add72653b3c2f8fe7aa1636f70ebd3a68e7df03a4c1c9053813a7fb6ad5ee,,
 Earlier_studies/figures/flow/check_flow.py,5400,5574ca986d3300b7244bc414b44cbe32bb830ccf476456c2a4e8f35c7ab49b70,,
-Earlier_studies/figures/flow/editable.py,9510,0ee08e0e435833def086e9aa0949049f48445c3499e861d4bd41da89e264cda7,,
-Earlier_studies/figures/flow/layout_flow.py,8994,808ee8da6b42bee326ca1612fc512bbe81bb4f48dffa7f19a8ebefb2fe2c8112,,
-Earlier_studies/figures/flow/measure_flow.py,3429,19ad9c3caada91daa47fd3b7c5cbf14c390e32a3a3965f30f7a763a50ecf7cd0,,
+Earlier_studies/figures/flow/editable.py,9596,432af5a3eabff3bba593cf139dc47c29f2836e95939388a747b878db86038fde,,
+Earlier_studies/figures/flow/layout_flow.py,9080,167c2c142a736981f6a00857fc8a6a8747eb9d69690bc4aabd9882d719f3f945,,
+Earlier_studies/figures/flow/measure_flow.py,3515,7a08ce17bac26c026d4ace2d4467436844c25e99df6f2b5d790ff63577eac863,,
+Earlier_studies/figures/flow/pulse_data.tex,9408,be53115b53592b79c09896ccb12702fc22c0a56e8ea36e713991a76840f6abeb,,
 Earlier_studies/figures/flow/pulse_values.csv,617,e4e458281d7cc2fdd5eb4d293f0262066ea2e3c97fcc89088de4859506a405f7,3,p | t_star | s_tau | eta | correction | adjusted_time | unrounded_updates | pulse_steps | deadline | follow_steps | end | checks | retained | n | retained_percent | cost
-Earlier_studies/figures/flow/typeset.py,3221,a1a162f23835bbe73f7fe8909c34d549bbfca276041b421faf807ebe83a67d14,,
+Earlier_studies/figures/flow/typeset.py,3307,31b116315b9a5f39f376dcdee380fc3f579dde985b4fb3c0d92d53a26fb957de,,
 Earlier_studies/figures/review/checks/Fig1_canvas.json,1529,3a52ce5e00e821c780538a4dede00272c329f06bd3d8c414b3afff233c10c876,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
 Earlier_studies/figures/review/checks/Fig2_canvas.json,1269,f326417bd94a13d4580e4726f2982bfa72655fea23f48a8a1805361ca4ad7196,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
 Earlier_studies/figures/review/checks/Fig3_canvas.json,1154,c4e4adbf77aa31502f7d90c528e02a4bf6cb002321bb4fcf57249e728e82b91d,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
 Earlier_studies/figures/review/checks/Fig4_canvas.json,1168,6f93cb5b023b0cb1d0036358ae52dcf9b6b30eac1e2b5f83bd3a91048b61880b,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
 Earlier_studies/figures/review/checks/Fig5_canvas.json,1701,5c99822475f1729c879cac8d1cc1dbfec9e7076a595627d1223db8b8d148f362,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
 Earlier_studies/figures/review/checks/Fig6_canvas.json,1250,818959f4be449874ccbfbe391ffc0624394a3d50612d44f42a1c1eb715a855c7,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
-Earlier_studies/figures/review/checks/PulseFlow_canvas.json,1582,42f17be672f5f802462f6cd9fb41327162b59ed077245f9d39c1c303cb9f8fe9,,article | figure | description | source | source_sha256 | font | renderer | inputs_sha256 | value_files | text_elements | min_text_pt | width_mm | height_mm | spill | check_text_pairs
-Earlier_studies/figures/review/checks/Threshold_canvas.json,1212,8ebac07f44c1a6644fef0dbfdbc371307cb0487d2e4dd46fbc40ab515abcf91b,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files
+Earlier_studies/figures/review/checks/PulseFlow_canvas.json,1796,ec361615ac1af8d47ff753537fc19082cecdad2cab3031f07d2fb667965c43fb,,article | figure | description | source | source_sha256 | font | renderer | inputs_sha256 | value_files | text_elements | min_text_pt | width_mm | height_mm | spill | check_text_pairs | text_measurement
+Earlier_studies/figures/review/checks/Threshold_canvas.json,1533,5bdb014440690739439a0627bc386c55149332d532d006f50e0b3679fe51c62d,,article | figure | description | source | width_mm | height_mm | font | min_text_pt | matplotlib | text_elements | spill | check_text_pairs | inputs_sha256 | value_files | source_sha256
 Earlier_studies/figures/review/checks/policy_numerics.json,1208,b0e0578ea2d94beb050270c40551ff5f9b3f60aaba631f5abd64030397242c20,,Fig1 | Fig2 | Fig3 | Fig4 | Fig5 | Fig6
 Earlier_studies/figures/src/article_checks.py,16079,f01b8a85a95aa7ee4b71e0e3ed1f0667691f2bcab98166f0faee9695c289022d,,
 Earlier_studies/figures/src/article_feedback.py,13833,bd23e76364ac7a47e0ebbb9e67490346ecc81e3992f365e0d470e4edd95ae0c6,,
-Earlier_studies/figures/src/article_model.py,12190,54a565c27f9624a344e0a77d2f77a31e5f22e270c634445d11d9c26ebe022f79,,
+Earlier_studies/figures/src/article_model.py,8231,93e284ed7f5f7849d31f9895b8ab5ce9802d2709025919de938131d3623ce428,,
 Earlier_studies/figures/src/article_protocol.py,9897,1f8ecb32bc186932bebb0768adaa1e5eea767a1008fa49b10d9db817df76bf4b,,
 Earlier_studies/figures/src/article_style.py,10050,aeccdb1d38d1d1b0a4028a720ec5eaa605f8efdc1831d488fdbc0d908a322352,,
 Earlier_studies/figures/src/bench1.py,4547,0ae7ef9108abff9cf62bfccfcda5db5457d43a18ee21063335e256ff3f1ff033,,
@@ -259,7 +260,7 @@ Earlier_studies/figures/src/dense_support.py,17875,3a8cde4a5087a9a11494e6deb84a3
 Earlier_studies/figures/src/dense_theory.py,10673,fb4d89ab14d8c6c4dbf6a23862929fd90dcbd5ffbc57880f5aa24d80b9ba7250,,
 Earlier_studies/figures/src/draw_all.py,304,3973bbdfe7319a1a1465185a003e40a9cdd3d9b5c1dff92efd445b35703576e1,,
 Earlier_studies/figures/src/draw_article.py,1319,0fc4d802d838693ad0e00a933cc8c948944abcf85e95dd066833715dd518e54f,,
-Earlier_studies/figures/src/draw_flow.py,5021,599e12750b52b498c86433e242acd577c142b7968650aeaafe0e492155fdda8b,,
+Earlier_studies/figures/src/draw_flow.py,3688,43b3d816c43a6e289a1ce911d09215cf648d5b427fd9e5aecdaff8f9b8979772,,
 Earlier_studies/figures/src/draw_revision.py,509,18c9e55bfd658f5254f269dab6efd293366f706b2e6ab760a6044090a8366ad9,,
 Earlier_studies/figures/src/extensions.py,9172,a8e1f2e1c67a06b8f97b2fec9e71895550ccb26268ce490a36ed9eb51c79f8c7,,
 Earlier_studies/figures/src/fig1.py,141,ec465b9a0495136e6677539dc1d33899849a18f5df74b3646210f48e973c90b3,,
@@ -276,7 +277,7 @@ Earlier_studies/figures/src/recheck_controls.py,2298,f2ef3067776e299b119504660cf
 Earlier_studies/figures/src/replay.py,6391,74eb1bbd64af4bbc6b129ba60bf6108f22018f58e3c123e7667bc0a4a74d3c64,,
 Earlier_studies/figures/src/style.py,10575,3d70d3ef6f345d39490c012c238cb0df0839999519529399b11013c43ffc2658,,
 Earlier_studies/figures/src/supplement.py,11116,77ace8a99644ec2bfff87cd2d191c9be03a6279e9eba2e3a985e3593eb0f4f94,,
-Earlier_studies/figures/src/verify_plates.py,10026,fed5e9d5970cad3efe943816385ea9939762d9a711f401416cdb7983b0792e98,,
+Earlier_studies/figures/src/verify_plates.py,10365,4103de45fe91d8eb6fe55fe8bb27a7a1c037dc2641ea4961055f05e1b3b234c5,,
 Earlier_studies/paper_v1/code/check_two_step_example.py,1489,da5373b56d99663b62a036291d92136b88865611df3950887db046e121abc8af,,
 Earlier_studies/paper_v1/code/closed_loop_common.py,2278,2dc2273c20584fbb3ee9f7ec8330080e5c4add6bfc9a1e84337193517a174180,,
 Earlier_studies/paper_v1/code/closed_loop_protocol.md,13450,dc0d105f736e1d2643bb0781b8e0a1660efcd8a202c04e1edcf20c445b9e29fd,,
@@ -362,7 +363,7 @@ Earlier_studies/paper_v1/data/table8_sensitivity.csv,1251,e528db936fdd66af6cafaf
 Earlier_studies/paper_v1/data/table9_budget_calibration.csv,8286,193d4cd8501b97ae6edef2e857684e1ec21eebad5662e5f3adf7c442690c8d95,81,s0 | lambda | b_star | ratio | cutoff_steps | nominal_budget | n | crossed | p_cross | ci_low | ci_high
 Earlier_studies/paper_v1/data/table9_budget_followup.csv,6817,80a1784e6a5f0914be9f651332d2d1ccd06dae62b714c3daea783b027506c73e,27,s0 | lam | ratio | n | horizon | u_minus | u_bar | bstar_pulls | burst_steps | nominal_pulls | seed | seed_child | burst_count | burst_p | burst_lo | burst_hi | horizon_count | horizon_p | horizon_lo | horizon_hi | final_count | final_p | final_lo | final_hi | late_only_count
 Earlier_studies/paper_v1/data/table9_budget_summary.csv,997,c684b50a04a5187f2215bde69dd0e54357e59d85f9a3413054cdca5b90742b31,9,s0 | lambda | b_star | n | max_steps | n_censored | b10 | b50 | b90 | b50_lo | b50_hi | b50_over_star
-Earlier_studies/requirements.txt,170,4d6021f88b2252536badd7e3f100bc5b980e8702fd5d95b5e5e6bb39f441322e,,
+Earlier_studies/requirements.txt,241,47b239857c57e8e53e33634afd625e6ea192c3093fc6dfc91699636fd31bbc5a,,
 Earlier_studies/validation/additional/aligned_path.csv,14561,f9075bc8c3cea7393071f73750414f1b941995f3cfbd4c725c4a76d1d6a208bd,612,B | schedule | offset | correct | n
 Earlier_studies/validation/additional/aligned_runs.csv,146945,1a72eacd87bb4712d73f869d3d781d8b665776ed960fc8d800324f096cdf9d76,1800,B | schedule | replicate | off | end | D_off | b_end | w_end | W_end | D_end | n_correct | fraction | all_correct
 Earlier_studies/validation/additional/aligned_summary.csv,1479,4e1fbb9c0963f346f535726e7099facc1d796745f6e463428a2c5d46e9eddf6e,6,B | schedule | off | end | n | window | off_D | off_D_lo | off_D_hi | end_D | end_D_lo | end_D_hi | all_D | all_D_lo | all_D_hi | end_W | end_W_lo | end_W_hi | fraction | frac_lo | frac_hi
@@ -388,7 +389,7 @@ Experiments/ALLOWANCE.md,1735,7952ef8ae19952678385f3830bb4441eac31a64037d797356a
 Experiments/DIAGNOSTIC.md,863,b2e21cfae6f18e9093dbc0bceb295ae4f4c615d3b8c5111044ca14f832eeb31c,,
 Experiments/FOLLOW_UP.md,1671,1202a32383c7beae7bf809b3b3620f682ae9b478a46499eee8c5ca8ecb8bb5a7,,
 Experiments/PLAN.md,7217,9d7d2346d7faf2065f57a488b4a06242823df4d6746af5a872cd258b5e3c0c84,,
-Experiments/README.md,9645,a9e76dff101ed2e07a37c9e99813d612e9fdf59fa7d61ee879497eee68847223,,
+Experiments/README.md,10072,fd35d6c7c9a61e89eb3d8b32c83b4150173f2c8ad4c379a38e33de5ec7d2393c,,
 Experiments/allowance.py,4156,f94a08edf2943e8395f4dd73c7883406946e08cdc594317e6f458885ff225e5c,,
 Experiments/analyse.py,10567,4a12b87ab4660c5e9e95b19d412b59f85a0ec08177839c16cca08f9949b55359,,
 Experiments/artwork/Fig5.json,499,9d0a08d7b60d25c7d0c18dabe0ffd90074de61b998da64f6b993b968286285f6,,python | numpy | numba | pandas | name | summary | width_pt | height_pt | font | source_files | matplotlib
@@ -397,9 +398,9 @@ Experiments/artwork/Fig5.png,229446,3a09904a2adaefb1ebfb1cb43d78bd46773e4b431166
 Experiments/artwork/Fig6.json,611,c8252a78350e26c0bb071dfae274dd39118827e2444c77140a63f3ae67d70feb,,python | numpy | numba | pandas | name | summary | width_pt | height_pt | font | source_files | matplotlib
 Experiments/artwork/Fig6.pdf,54585,979f7f7dd977b39d1d6e413cb43f5735344fa3a87095bfc2d0dbc1877bad9ab5,,
 Experiments/artwork/Fig6.png,212103,f42e5c79fe424f5959bd25d2c739531d3c8559b1680df1ca2eb25b95b06e339c,,
-Experiments/artwork/Fig8.json,511,3f71962ecd15c3fb95ee5dde091ffcdccb9561838b322807870cf5903054058c,,python | numpy | numba | pandas | name | summary | width_pt | height_pt | font | source_files | matplotlib
-Experiments/artwork/Fig8.pdf,51596,6c5613169972ef9386b27dbf31297cb6017997e433f30e2e2704f08c481957fb,,
-Experiments/artwork/Fig8.png,188475,9bab0e409861bfad4b5d14bb29ec27310bf0b985caf8381a7c43beff47ed68cd,,
+Experiments/artwork/Fig8.json,413,f9289a102744b9b63392c879e99cdfca7aa13351c531a59c5f1ab3fad1d73390,,name | summary | width_pt | height_pt | font | matplotlib | source_files
+Experiments/artwork/Fig8.pdf,58367,b0540f043130f00faa9bc4673e2cb14a8275903f216bd7e641e20586ffcdca28,,
+Experiments/artwork/Fig8.png,588537,3354859aa9bd95699391a4e8aa9577b33a2fdf1f1f99785df633917ee25211cd,,
 Experiments/artwork/FigS6.json,397,c858fc8cb1eddfd2b8f8d904b1f32340632742b86e15366cc9ed535c947d8d03,,python | numpy | numba | pandas | name | summary | width_pt | height_pt | font | source_files | matplotlib
 Experiments/artwork/FigS6.pdf,62616,ed37be36ce12dfde86522da839334d4e07cf43d7afe6ce7b0db8464cfe7c55bf,,
 Experiments/artwork/FigS6.png,296746,7818bc2fc4e28a97a01393aa7caa6b7fc2a3e78aab3da797247c1d9aeb6efba0,,
@@ -412,7 +413,7 @@ Experiments/conditions.py,1744,7b01532992e835ca629345ce00b2931de27b6c4706d8576d9
 Experiments/dense.py,9174,e2c57b505cd49491feef222b8703163c11d4df59b1762a081ace9c2ec065d3cd,,
 Experiments/exchange.py,3504,3c697c720d5d08c1f42b19b361c100f97f143ec5c7a0e4e78bbadf42bac03047,,
 Experiments/extra_figures.py,4122,0fa6e3dbc5cf54b5628693a8d0b037ab702efd636219870ea94e1f8a363445d9,,
-Experiments/figures.py,9951,df42f1d6c523145e59f2acea47ebdc8b2f78bcca68bb9d13461e84247671ce6c,,
+Experiments/figures.py,7789,c26f8e883085de979adddfb1c138bb48589ce86a4967be3aa9df8b79a8ec49fb,,
 Experiments/followup.py,6781,6d5d3a25d12bd3b2f2f25d4973fca76264cd76c609f4d755b9f56969fdebd1bf,,
 Experiments/geometry.py,6659,36489fa9c5a4eff3c9d874a739a4c52b0af30fce91864174f20949bdfae03668,,
 Experiments/paper_tables.py,6134,8b14c1b8c92c0d9d16893f62614176d408022f64111b66aa4aa24d2d1baa0aed,,
@@ -434,7 +435,7 @@ Experiments/raw/E5_depth.csv.gz,509045,93134bbbf05b2255a0885b5f558980a19e633579e
 Experiments/raw/E5_extension.csv.gz,83177,0a9824eaa58d8f18aa5a2f8b84a1508cd53794babddef9fd8e98d5f92b3df7c8,16896,d | eta | seed | grid_id | s0 | first_q
 Experiments/raw/E5_thresholds.csv,356,23928dd8f341cf32140640cac34ecc1f0a7da4b8abd0ae83d0d880e3f3b12bec,5,d | s_infinite | s_T | w_T | check_time
 Experiments/requirements.txt,223,7dcc3bb85bc1f806f7d6a852768e5b239131106bf1a8560c5f3adbbc720cbe4d,,
-Experiments/run_all.py,3167,051b707dd692c31f5f03e0108e7c8cd0198d573d77f0dc7c9c16d42ad2ae8337,,
+Experiments/run_all.py,3488,6f4b564bb71c46f14bb13344ffe2f3336e246557beefb9876e5aa63d5b009546,,
 Experiments/tables/E1_all.csv,49028,4ad184839818aab4b181958d5da2c7369a97bab7db3eefe95a92c436137e0a3d,54,d | world | arm | n | contact_mean | contact_sd | contact_se | contact_median | contact_minimum | contact_maximum | contact_count | contact_low | contact_high | entry_mean | entry_sd | entry_se | entry_median | entry_minimum | entry_maximum | entry_count | entry_low | entry_high | active_deadline_mean | active_deadline_sd | active_deadline_se | active_deadline_median | active_deadline_minimum | active_deadline_maximum | active_deadline_count | active_deadline_low | active_deadline_high | retained_mean | retained_sd | retained_se | retained_median | retained_minimum | retained_maximum | retained_count | retained_low | retained_high | active_final_mean | active_final_sd | active_final_se | active_final_median | active_final_minimum | active_final_maximum | active_final_count | active_final_low | active_final_high | fraction_mean | fraction_sd | fraction_se | fraction_median | fraction_minimum | fraction_maximum | pulls_mean | pulls_sd | pulls_se | pulls_median | pulls_minimum | pulls_maximum | conditional_reward_mean | conditional_reward_sd | conditional_reward_se | conditional_reward_median | conditional_reward_minimum | conditional_reward_maximum | realized_reward_mean | realized_reward_sd | realized_reward_se | realized_reward_median | realized_reward_minimum | realized_reward_maximum | cost_mean | cost_sd | cost_se | cost_median | cost_minimum | cost_maximum | cap_equiv_mean | cap_equiv_sd | cap_equiv_se | cap_equiv_median | cap_equiv_minimum | cap_equiv_maximum
 Experiments/tables/E1_allowance.csv,4499,b55edae90840861d7b72f00beaeceb322f227f2157ec960e61f6e2af0be0b3cc,21,batch | d | world | eta | a | pairs | cost_direct | cost_shared | hold_direct | hold_adjusted | hold_equal | changed_steps | only_adjusted | only_equal | diff_adj_equal | se | lo | hi | diff_equal_direct | se_ed | lo_ed | hi_ed
 Experiments/tables/E1_contrasts.csv,18394,3b30db8277d80873347cac64a7599f805bbe75d3f2891cd9cb77b65102971f46,126,d | world | measure | left | right | n | mean | sd | se | median | minimum | maximum | positive | negative | zero | low | high | degenerate
@@ -461,10 +462,41 @@ Experiments/tables/tex/sfitted.tex,1141,57414af2c856ffdf31cbfaaae71e84ec2379f5b9
 Experiments/tables/tex/smlp.tex,849,a70809c8c30c8526be43418f37245ee40524a1f4eebfbe6f4c7e3d45a2844006,,
 Experiments/tables/tex/spilot.tex,1026,585e4553ef53fe24559c7b3d5e34fda0a2d4f7a2dea13e6ed0a302398444ddb0,,
 Experiments/unknown.py,8381,9f532310079e74b924f2ac15af6446f1196fb4da44d27570fd29092bbfe47814,,
+Figures/Fig1.pdf,76930,6ade7090ddfbfee36c4af56557c0b53ed2f8a0726fb025f40f444c8ffd8026b5,,
+Figures/Fig1.png,397037,ff6ac7954f996acd5d61e67b385980977e72df8f89de93f190f643370b00e516,,
+Figures/Fig1.svg,121872,83c38341fa6a4d16a9881944f15901300e11bdf11b838ce85bfde3f1c6e4fdeb,,
+Figures/Fig3.pdf,70934,c5fce0246cd899f2d3133c54c56b5fc195ccebf9875aa19ed5a8c43fff6764f2,,
+Figures/Fig3.png,576785,7ca951f9469db5185d6740a329bcf898db9a3e3f58e8ee7764b7d5bb8514d161,,
+Figures/Fig3.svg,402322,404a36376157d54909b22c10bab733076994ede6ee18492254774ed6e3fe3b1c,,
+Figures/Fig8.pdf,58367,b0540f043130f00faa9bc4673e2cb14a8275903f216bd7e641e20586ffcdca28,,
+Figures/Fig8.png,588537,3354859aa9bd95699391a4e8aa9577b33a2fdf1f1f99785df633917ee25211cd,,
+Figures/Fig8.svg,58334,0dfe7b6e9284027aab7607e563bc7601107ea2e7e54e1e731f3d65c27901eeff,,
+Figures/README.md,6896,c6285695ecd0609ae78f500408bc6e9e124fd30d57491e3849a570a1bdb9466d,,
+Figures/requirements.txt,103,c1a2204be8e963f9d5972255183601cc1c9c0d99806393418ca23898499421e5,,
+Figures/source/alt_text.txt,885,46fe203df7797851c46f2e4f3c240b4e54a0570638aee34ffb35cf1aa48f14d7,,
+Figures/source/data/growth.csv,24652,3c21d32e181c8ecaafcdc776bde54bea5111a762442c5b9dfd056bfe2c53b54d,504,factor | maximum | baseline
+Figures/source/data/inputs.json,4641,6133abc340c944289ee05f6c83e1637e609ecd3a9c45403c1ff4b59b4dce5120,,replay | sha256 | version
+Figures/source/data/model.json,147,4297febb7301a8255466e728a559df0b812b7a896736608baa3be8ed608739b3,,threshold | baseline | cap | gain | decay | duration | tail
+Figures/source/data/networks.csv,1322,4879f7a9e63ed4101359283cbb1fa8eb839e328215ebc9695c853c4260234464,12,pre | act | layers | base | early | late | uniform | weaker | diff | lo | hi | equal | n
+Figures/source/data/pulse.csv,575,21629a63f989c5189aa027889325855c37ff0645771b34cb1aee76382d66f7c7,3,p | t_star | s_tau | eta | correction | adjusted_time | unrounded_updates | pulse_steps | deadline | follow_steps | end | checks | retained | n | retained_percent | cost
+Figures/source/data/retention.csv,438,94a4ab295c73eb999644935b53a9b0b7f550daff105f28e03ad3f5c7f540dc74,6,case | start | schedule | steps | cost | retained | trials | wilson_low | wilson_high
+Figures/source/extract.py,7773,ca81d32c8424e516d089a9e0f95af46320897b2050aa76b9ecb88510db4156a7,,
+Figures/source/layout.py,5614,02b7a1434a8a74d21c0b33b32667fc1b8a5ba16f6274b0adce233d774730dbb5,,
+Figures/source/mechanism.py,5285,1da0089f55696cd697970bdd7e651263c433e381a72c6a48a81e839d92705b68,,
+Figures/source/networks.py,6251,5b168baad69a65ed099ebd22d395dfbbafa2e6ddb32b8f03ceee92ea452daec4,,
+Figures/source/pulse.py,3679,6c6d67b49dfbd295588052a25b291e048a7fc87edf78b56cf98d844ab0265791,,
+Figures/source/pulse.tex,5895,5e1add72653b3c2f8fe7aa1636f70ebd3a68e7df03a4c1c9053813a7fb6ad5ee,,
+Figures/source/pulse_data.tex,9408,be53115b53592b79c09896ccb12702fc22c0a56e8ea36e713991a76840f6abeb,,
+Figures/source/redraw.py,3621,c90830abf5e476da2d04864c109fd40f219d327904f239b6d8905e5d794e3c2e,,
+Figures/source/revision.json,2019,cc1f615312bf9c7881742153f362b7afabd7cd0539c5293e9b37f4009d643c12,,release | previous | previous_commit | version_url | previous_url | article_figures
+Figures/source/verify.py,6482,407015505c484aab8d740d13c2afa33af48b3e2d819170958aaad0430b18cae5,,
 Verification/conditions.csv,606,46b59185c4424af81b60589969fcf403bd936836fd9ed9f9d6867d613f4ab9ab,6,d | world | contraction_margin | contact_slope | crossing_speed | intercept_margin | capture_margin | contact_time
-Verification/earlier_checks.txt,4625,e7924f7b31fad59e3a64c9f17e8520445df6ffba2d823c5b7511ffc86d535332,,
+Verification/earlier_checks.txt,4455,28b210f1704a9e8bff4e4aae229a23b8a3320a81304eb11547b76912058db0ec,,
 Verification/independent_checks.txt,733,0caacc46cfa614057f1a12d743b8a4baf152c16dd83b508f5bdb8437a9ce4c7a,,
-Verification/replication_sha256.txt,4884,006b8069d470504771d785549056ba4536d549605f51ae8cd1734bc559ca460c,,
-Verification/reproduction.txt,8772,7ef344d089dae8142c4189beb15152f3986cc3c7b17d60c7ace57c306fdaea3e,,
-check_all.py,4355,e7db8d034b036a09aa793971732dc15152333ff44aeeae9f18d6f7e818fc844f,,
+Verification/replication_sha256.txt,4884,67503da45ae27835d6d423c6e3e77855355f726add784c8bcec7997daeec7d16,,
+Verification/reproduction.txt,8636,ba88d9aa7302ace6f744f664114c8f9e1eb960b15d2cdffb418937d974006fee,,
+Verification/revised_figures.txt,1637,f25becfbfae24345a1ee980a79c535e2b2fde2e4b13eccc0731216b4aef72986,,
+Verification/verify_rebuild.py,3264,3bee5d576a5b63d864fe0d80544676ad3950b70c5cec46bb37a4f49dd19f18d5,,
+check_all.py,6356,3f146b1fc822d53ad3ba8019b88f486cf0ecb93aaafa36e8a5f06d26e849f0f9,,
 verify_archive.py,666,fdf82299d8c970967fc7ae639eded5e5abc06a4b29f619361805d3b8134a1773,,
+verify_paper.py,2436,83f11c5da33584e0ea64527322677f5201e27f582def48498d1091853ceeda3a,,

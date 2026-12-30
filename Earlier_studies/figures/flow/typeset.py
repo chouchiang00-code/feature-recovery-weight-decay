@@ -1,3 +1,4 @@
+# Historical v1.0.0 layout only. For the current drawing use Figures/source/pulse.py.
 """Emit standalone XeLaTeX/TikZ and compile the English or Chinese plate."""
 from pathlib import Path
 from layout_flow import *

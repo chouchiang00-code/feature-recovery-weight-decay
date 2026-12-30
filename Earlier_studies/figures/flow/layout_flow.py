@@ -1,3 +1,4 @@
+# Historical v1.0.0 layout only. For the current drawing use Figures/source/pulse.py.
 """Geometry of the pulse calibration plate. Coordinates are PDF points, top down.
 The TeX and editable drawing backends share the same endpoints and data.
 """

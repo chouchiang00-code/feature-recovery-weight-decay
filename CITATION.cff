@@ -5,10 +5,10 @@ title: "Replication materials for When Can Exploration Restore a Feature Suppres
 authors:
   - family-names: "Qiu"
     given-names: "Qiang"
-version: "1.0.0"
-date-released: 2026-12-29
+version: "1.1.0"
+date-released: 2026-12-30
 repository-code: "https://github.com/chouchiang00-code/feature-recovery-weight-decay"
-url: "https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.0.0"
+url: "https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.1.0"
 license: MIT
 keywords:
   - contextual bandits

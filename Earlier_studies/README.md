@@ -32,7 +32,7 @@ python -B -X utf8 figures/src/check_wait.py
 python -B -X utf8 figures/src/verify_plates.py
 ```
 
-The first command verifies file digests. The next five check the policy records, finite-step example, costs, qualification masks and paired comparisons. The last three reconstruct the eleven figures, independently check the waiting calculation and verify the numerical panels. The course of each run is fixed in this archive. No new histories are drawn by the plotting code. Verify the untouched copy first. Redrawing in another environment may change the rendering hashes.
+The first command verifies file digests. The next five check the policy records, finite-step example, costs, qualification masks and paired comparisons. The last three check the revised Figs. 1 and 3, reconstruct the other nine earlier figures, independently check the waiting calculation and verify the numerical panels. The course of each run is fixed in this archive. No new histories are drawn by the plotting code. Verify the untouched copy first. Redrawing in another environment may change the rendering hashes.
 
 To check the typeset tables, extract the manuscript source package and supply the actual paths to their TeX files.
 
@@ -44,7 +44,9 @@ The comparison reads the three earlier article tables and the twelve earlier sup
 
 ## Recreating the artwork
 
-Use the plot identifiers in the first column below. The plot identifiers refer to the earlier article. Specifying no figure names regenerates the complete set. The optional export requires Poppler (pdftoppm) for the Fig. 3 PNG and writes PDFs, editable SVGs, PNGs and a provenance JSON file per figure. The 27 numerical tables for the figures are written under `figures/data`. The existing source archive retains older internal filenames for compatibility.
+For the revised Figs. 1 and 3, use the [full rebuild and numerical checks](../Figures/README.md). Their original master paths are kept here so that the figure index, archived scripts and article source ZIPs agree. The first release and its earlier layouts remain [available separately](https://github.com/chouchiang00-code/feature-recovery-weight-decay/releases/tag/v1.0.0). Work on a copy when running the earlier plotting pipeline, which writes local outputs. The reference environment for the other nine earlier drawings uses fontTools 4.67.0.
+
+Use the plot identifiers in the first column below. The plot identifiers refer to the earlier article. With no figure names the command processes all eleven. The optional export requires Poppler (pdftoppm) for Figs. 1 and 3. It writes PDFs, SVGs, PNGs and a provenance JSON file per figure. The Fig. 3 export copies the checked TikZ master. Use the full rebuild command above to recompile it. The 27 numerical tables for the figures are written under `figures/data`. The existing source archive retains older internal filenames for compatibility.
 
 ```text
 python -B -X utf8 figures/src/draw_article.py --export ../art --dpi 600
@@ -79,11 +81,11 @@ python -B -X utf8 figures/src/draw_article.py Fig5 FigS5 --export ../selected
 | HEAT-E31F01F413 | [emanuelemassaro/LST_exposure](https://github.com/emanuelemassaro/LST_exposure) |
 | BENCH-FEA01A89E7 | [goodfire-ai/evee-manuscript](https://github.com/goodfire-ai/evee-manuscript) |
 
-For the worked example in Fig. 3, we studied the layout of [Stutz et al., Learning Optimal Conformal Classifiers, Fig. 1 (ICLR 2022)](https://arxiv.org/pdf/2110.09192#page=2). The layout separates the forward computation from a secondary path and places an example alongside the method. Our two lower branches are distinct negative outcomes. They do not represent a gradient or a sample split. The aligned time bars were informed by AgentFigureGallery reference MULTI-916600B5C7 from [captainbioinfo/AI_and_Biotech_Project](https://github.com/captainbioinfo/AI_and_Biotech_Project). All equations, results and graphic elements in Fig. 3 are specific to this study.
+For the original v1.0.0 Fig. 3, we studied the layout of [Stutz et al., Learning Optimal Conformal Classifiers, Fig. 1 (ICLR 2022)](https://arxiv.org/pdf/2110.09192#page=2). The layout separates the forward computation from a secondary path and places an example alongside the method. The two branches in that version indicate distinct negative outcomes. They do not represent a gradient or a sample split. The aligned time bars were informed by AgentFigureGallery reference MULTI-916600B5C7 from [captainbioinfo/AI_and_Biotech_Project](https://github.com/captainbioinfo/AI_and_Biotech_Project). All equations, results and graphic elements in Fig. 3 are specific to this study.
 
 The gallery IDs above document the earlier design study. The present figures also draw on the diagnostic comparisons in [Nikishin et al.](https://proceedings.mlr.press/v162/nikishin22a.html), [Sokar et al.](https://proceedings.mlr.press/v202/sokar23a.html) and [Lyle et al.](https://proceedings.mlr.press/v274/lyle25a.html). The duration profile adapts a statistical display from [Agarwal et al.](https://proceedings.neurips.cc/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html) to a single task. Intervals on that profile are pointwise Wilson intervals over training histories.
 
-The records in `figures/review/checks/*_canvas.json` and `field/results/{Alarm,Field,Trajectories}.json` give the printed identifier, an image description, input and numerical-export digests, and checks of all visible text boxes at article width. The reference plots use Arial, with DejaVu Sans for mathematical symbols and as a fallback. Inspect rendering when changing fonts. `article_style.py` sets dimensions, line styles and export options. `draw_revision.py` accepts the legacy internal stems in the second column. The older standalone plotting modules are retained for historical reproducibility only.
+The records in `figures/review/checks/*_canvas.json` and `field/results/{Alarm,Field,Trajectories}.json` give the printed identifier, an image description, input and numerical-export digests, and checks of all visible text boxes at article width. Most reference plots use Arial with DejaVu Sans for mathematical symbols and as a fallback. Fig. 1 uses Arial and STIX, and Fig. 3 uses Arial and Latin Modern. Inspect rendering when changing fonts. `article_style.py` sets dimensions, line styles and export options. `draw_revision.py` accepts the legacy internal stems in the second column. The older standalone plotting modules are retained for historical reproducibility only.
 
 * Fig. 1 solves the smaller positive cap root numerically. A balanced depth-three factor obeys a relative growth rate of `u*s*(1.5-s**3)-0.0085`. Retention includes the deadline and 5,000 subsequent states. The plotted cost is rescaled by the step size.
 * Fig. 2 evaluates 121 integer waits from 0 to 120. The original pulse ends at first contact. Applying that pulse after a wait gives the score deficit in panel c. Extending the pulse to contact gives the cost in d. A separate integration of the original three-dimensional dynamics checks this calculation.
@@ -158,18 +160,11 @@ The reference environment uses NumPy, SciPy, scikit-learn, pandas, Matplotlib an
 Kassis, T., Agarwal, V., He, Y., Patel, D., & Brueckner, A. M. (2026). *Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents*. [arXiv:2609.00065](https://doi.org/10.48550/arXiv.2609.00065).
 ## Rebuilding the worked example in Fig. 3
 
-Run `python -B -X utf8 figures/src/draw_article.py Fig3` from this directory. The script recomputes the first zero of the maximum-rate path, the full covariance from Eq. (27) and the results for each target. It compares the crossing time with the analytic trajectory and the counts with each paired run. It checks the actual endpoints of the three schedules, the measured text boxes and the hashes of the typeset source and PDF. No TeX installation is needed for these checks. The archive includes the vector master for platforms without Arial.
+Run `python -B -X utf8 figures/src/draw_article.py Fig3` from this directory for a numerical check without TeX. The script checks the first zero of the maximum-rate path, the covariance and the three target probabilities against the saved paired histories. It verifies the input and vector hashes. The model and outcomes come from `paper_v1/data/closed_loop/frontier_protocol.json`, `frontier_summary.csv` and `frontier_runs.csv`.
 
-To typeset a fresh master, install XeLaTeX with standalone, PGF/TikZ, Latin Modern, fontspec and Arial. Run the following command. If Poppler is on PATH, the script also compares the two renderings at 300 dpi.
+For an independent typeset copy run `python -B -X utf8 figures/src/draw_flow.py --typeset ../../pulse_rebuild` using the environment for the revised figures. The [TikZ source](../Figures/source/pulse.tex) reads [macros](../Figures/source/pulse_data.tex) calculated by [pulse.py](../Figures/source/pulse.py). The local copies `figures/flow/PulseFlow.tex` and `figures/flow/pulse_data.tex` contain the same geometry and values. The four historical programs `layout_flow.py`, `typeset.py`, `editable.py` and `measure_flow.py` describe the v1.0.0 layout only. Use that tagged copy to work with them.
 
-```text
-python -B -X utf8 figures/src/draw_flow.py --typeset ../typeset
-```
-
-The model and outcomes come from `paper_v1/data/closed_loop/frontier_protocol.json`, `frontier_summary.csv` and `frontier_runs.csv` in the same folder. Select case d2, step size 0.01 and arm early. The bar endpoints and numbers appear in `figures/data/Fig3_pulse.csv`. Computations use unrounded floating-point values before taking the floor. The worked example uses the setting of the first row of Table 3 with the distinct evaluation horizon of Section 8.2.
-
-The calculation and editable geometry are in `figures/flow/check_flow.py` and `figures/flow/layout_flow.py`. The independent TeX file `figures/flow/PulseFlow.tex` is sufficient to typeset the English figure. In a numerical search, a zero that has not yet been observed is not evidence that deterministic contact is impossible. The negative branch in panel a applies only if the contact time is infinite.
-
+A numerical search that has yet to find a zero does not establish that contact is impossible. The negative branch in panel a applies only if the deterministic contact time is infinite.
 
 ## Rebuilding the procedure in Fig. 5a
 

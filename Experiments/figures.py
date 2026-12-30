@@ -120,45 +120,13 @@ def policies():
     end(g,'Fig6',['tables/E1_all.csv','tables/E1_validation.csv','tables/E1_predictions.csv'],'Concentration of a fitted budget and allowance for estimation noise')
 
 def network():
-    t=csv('E2_pooled.csv')
-    c=csv('E2_contrasts.csv')
-    g=fig(358)
-    head(g,2,8,'a','5,000 updates before the change')
-    head(g,240,8,'b','15,000 updates before the change')
-    items=[('early','Early',B,'o'),('late','Late',P,'^'),('uniform','Uniform',R,'s'),('weaker','Reduced decay',T,'D'),('base','Unchanged',K,'x')]
-    for (arm,lab,col,m),x in zip(items,[14,82,146,229,349]):
-        mark(g,x,27,col,m,lab,9.25,open=(arm in ('late','uniform','weaker')))
-    rows=[(j,k) for j in ('tanh','relu') for k in [1,2,3]]
-    for j,pre in enumerate((5000,15000)):
-        a=ax(g,[53,278][j],41,165,166)
-        a.set(xlim=(-4,104),xticks=[0,25,50,75,100],yticks=np.arange(6),yticklabels=['tanh 1','tanh 2','tanh 3','ReLU 1','ReLU 2','ReLU 3'],ylim=(5.53,-.53),xlabel='Mean fraction of checks passed (%)')
-        a.grid(axis='x')
-        a.tick_params(axis='y',length=0,pad=5)
-        for i,(act,L) in enumerate(rows):
-            if i%2==1:a.axhspan(i-.5,i+.5,color=BG,zorder=-9)
-            if i==2:a.axhline(2.5,color='#98AFBF',lw=.75)
-            for k,(arm,_,col,m) in enumerate(items):
-                row=t[(t.pre==pre)&(t.hidden==L)&(t.activation==act)&(t.arm==arm)].iloc[0]
-                y=i+(k-2)*.18
-                a.plot(row.value90_mean*100,y,marker=m,color=col,ms=3.28 if m!='x' else 3.7,mfc=col if arm=='early' else 'white',mew=.86,ls='none')
-    line(g,1,447,243)
-    head(g,2,256,'c','Early minus uniform, 5,000 updates')
-    head(g,240,256,'d','Early minus uniform, 15,000 updates')
-    for j,pre in enumerate((5000,15000)):
-        a=ax(g,[53,278][j],269,165,57)
-        a.set(xlim=(-6,72),xticks=[0,20,40,60],yticks=np.arange(6),yticklabels=['1','2','3','1','2','3'],ylim=(5.53,-.53),xlabel='Paired difference (percentage points)')
-        a.tick_params(axis='y',length=0,labelsize=7.9)
-        a.axvline(0,c=MUTED,lw=.83,ls=(0,(3,1.5)))
-        a.grid(axis='x')
-        a.axhspan(2.5,5.5,fc=BG,zorder=-10)
-        for i,(act,L) in enumerate(rows):
-            h=c[(c.pre==pre)&(c.hidden==L)&(c.activation==act)&(c.right=='uniform')].iloc[0]
-            color=B if i<3 else P
-            a.plot([h.low*100,h.high*100],[i,i],c=color,lw=1.2)
-            a.plot(h['mean']*100,i,marker='o' if i<3 else '^',ms=3.4,mfc='white' if h.degenerate else color,mew=.85,mec=color,ls='none')
-        for i,ss in enumerate(('tanh','ReLU')):
-            a.text(-17.0,i*3+1,ss,va='center',fontsize=8.5,ha='center')
-    end(g,'Fig8',['tables/E2_pooled.csv','tables/E2_contrasts.csv'],'Exploration schedules in fully connected networks on the digit task')
+    """Use the same generator for the standalone E2 run and the released figure."""
+    from pathlib import Path
+    import sys,subprocess
+    here=Path(__file__).resolve().parent
+    src=here/'figure8' if (here/'figure8').is_dir() else here.parent/'Figures'/'source'
+    subprocess.run([sys.executable,'-B',str(src/'networks.py'),'--study',str(here)],check=True)
+    print('Exported Fig8',flush=True)
 if __name__=='__main__':
     with mpl.rc_context(RC):
         map_depth()
